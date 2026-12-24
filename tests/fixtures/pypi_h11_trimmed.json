@@ -1,0 +1,129 @@
+{
+ "info": {
+  "name": "h11",
+  "version": "0.16.0",
+  "summary": "A pure-Python, bring-your-own-I/O implementation of HTTP/1.1"
+ },
+ "releases": {
+  "0.13.0": [
+   {
+    "filename": "h11-0.13.0-py3-none-any.whl",
+    "packagetype": "bdist_wheel",
+    "url": "https://files.pythonhosted.org/packages/19/d2/32a15a4955be1b8114a1c570999eefd31279c7f9aa2d2a43d492a79b53c5/h11-0.13.0-py3-none-any.whl",
+    "size": 58155,
+    "digests": {
+     "blake2b_256": "19d232a15a4955be1b8114a1c570999eefd31279c7f9aa2d2a43d492a79b53c5",
+     "md5": "aa1293e6f808c3017c9c22b1e95c2e49",
+     "sha256": "8ddd78563b633ca55346c8cd41ec0af27d3c79931828beffb46ce70a379e7442"
+    },
+    "yanked": false,
+    "python_version": "py3",
+    "upload_time_iso_8601": "2022-01-19T20:45:23.513641Z"
+   },
+   {
+    "filename": "h11-0.13.0.tar.gz",
+    "packagetype": "sdist",
+    "url": "https://files.pythonhosted.org/packages/fa/a6/450568b2d62dd633be53f69890332bb0ce78183ffbe1e514c2b3102efff5/h11-0.13.0.tar.gz",
+    "size": 100165,
+    "digests": {
+     "blake2b_256": "faa6450568b2d62dd633be53f69890332bb0ce78183ffbe1e514c2b3102efff5",
+     "md5": "83235d9b0593917233aa009f6d1d42a3",
+     "sha256": "70813c1135087a248a4d38cc0e1a0181ffab2188141a93eaf567940c3957ff06"
+    },
+    "yanked": false,
+    "python_version": "source",
+    "upload_time_iso_8601": "2022-01-19T20:45:24.995982Z"
+   }
+  ],
+  "0.14.0": [
+   {
+    "filename": "h11-0.14.0-py3-none-any.whl",
+    "packagetype": "bdist_wheel",
+    "url": "https://files.pythonhosted.org/packages/95/04/ff642e65ad6b90db43e668d70ffb6736436c7ce41fcc549f4e9472234127/h11-0.14.0-py3-none-any.whl",
+    "size": 58259,
+    "digests": {
+     "blake2b_256": "9504ff642e65ad6b90db43e668d70ffb6736436c7ce41fcc549f4e9472234127",
+     "md5": "47f19bfed53c8f9278749c532490977e",
+     "sha256": "e3fe4ac4b851c468cc8363d500db52c2ead036020723024a109d37346efaa761"
+    },
+    "yanked": false,
+    "python_version": "py3",
+    "upload_time_iso_8601": "2022-09-25T15:39:59.680277Z"
+   },
+   {
+    "filename": "h11-0.14.0.tar.gz",
+    "packagetype": "sdist",
+    "url": "https://files.pythonhosted.org/packages/f5/38/3af3d3633a34a3316095b39c8e8fb4853a28a536e55d347bd8d8e9a14b03/h11-0.14.0.tar.gz",
+    "size": 100418,
+    "digests": {
+     "blake2b_256": "f5383af3d3633a34a3316095b39c8e8fb4853a28a536e55d347bd8d8e9a14b03",
+     "md5": "84c33fc0aa1f868928114c4d02c43dc2",
+     "sha256": "8f19fbbe99e72420ff35c00b27a34cb9937e902a8b810e2c88300c6f0a3b699d"
+    },
+    "yanked": false,
+    "python_version": "source",
+    "upload_time_iso_8601": "2022-09-25T15:40:01.519504Z"
+   }
+  ],
+  "0.16.0": [
+   {
+    "filename": "h11-0.16.0-py3-none-any.whl",
+    "packagetype": "bdist_wheel",
+    "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+    "size": 37515,
+    "digests": {
+     "blake2b_256": "044b29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1",
+     "md5": "ab5835960dca6f63c9317c218f646e66",
+     "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+    },
+    "yanked": false,
+    "python_version": "py3",
+    "upload_time_iso_8601": "2025-04-24T03:35:24.344199Z"
+   },
+   {
+    "filename": "h11-0.16.0.tar.gz",
+    "packagetype": "sdist",
+    "url": "https://files.pythonhosted.org/packages/01/ee/02a2c011bdab74c6fb3c75474d40b3052059d95df7e73351460c8588d963/h11-0.16.0.tar.gz",
+    "size": 101250,
+    "digests": {
+     "blake2b_256": "01ee02a2c011bdab74c6fb3c75474d40b3052059d95df7e73351460c8588d963",
+     "md5": "af51401a776fd654cfd98a197af9f21f",
+     "sha256": "4e35b956cf45792e4caa5885e69fba00bdbc6ffafbfa020300e549b208ee5ff1"
+    },
+    "yanked": false,
+    "python_version": "source",
+    "upload_time_iso_8601": "2025-04-24T03:35:25.427659Z"
+   }
+  ]
+ },
+ "urls": [
+  {
+   "filename": "h11-0.16.0-py3-none-any.whl",
+   "packagetype": "bdist_wheel",
+   "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+   "size": 37515,
+   "digests": {
+    "blake2b_256": "044b29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1",
+    "md5": "ab5835960dca6f63c9317c218f646e66",
+    "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+   },
+   "yanked": false,
+   "python_version": "py3",
+   "upload_time_iso_8601": "2025-04-24T03:35:24.344199Z"
+  },
+  {
+   "filename": "h11-0.16.0.tar.gz",
+   "packagetype": "sdist",
+   "url": "https://files.pythonhosted.org/packages/01/ee/02a2c011bdab74c6fb3c75474d40b3052059d95df7e73351460c8588d963/h11-0.16.0.tar.gz",
+   "size": 101250,
+   "digests": {
+    "blake2b_256": "01ee02a2c011bdab74c6fb3c75474d40b3052059d95df7e73351460c8588d963",
+    "md5": "af51401a776fd654cfd98a197af9f21f",
+    "sha256": "4e35b956cf45792e4caa5885e69fba00bdbc6ffafbfa020300e549b208ee5ff1"
+   },
+   "yanked": false,
+   "python_version": "source",
+   "upload_time_iso_8601": "2025-04-24T03:35:25.427659Z"
+  }
+ ]
+}
