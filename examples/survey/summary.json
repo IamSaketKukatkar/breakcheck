@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-24",
+ "libraries": 30,
+ "releases_analysed": 2499,
+ "releases_not_analysable": 24,
+ "pairs_compared": 2469,
+ "pairs_set_aside_unparsed_files": 148,
+ "pairs_checked": 2321,
+ "by_bump": {
+  "0.x minor": {
+   "pairs": 262,
+   "with_breaking_finding": 143
+  },
+  "0.x patch": {
+   "pairs": 470,
+   "with_breaking_finding": 106
+  },
+  "1.0+ major": {
+   "pairs": 116,
+   "with_breaking_finding": 74
+  },
+  "1.0+ minor": {
+   "pairs": 613,
+   "with_breaking_finding": 153
+  },
+  "1.0+ patch": {
+   "pairs": 860,
+   "with_breaking_finding": 80
+  }
+ },
+ "flagged_pairs_default_policy": 339,
+ "libraries_with_a_flagged_pair": 28,
+ "breaking_findings_in_flagged_pairs": 1480,
+ "findings_by_rule": {
+  "BC002": 224,
+  "BC005": 183,
+  "BC006": 160,
+  "BC004": 130,
+  "BC010": 126,
+  "BC003": 114,
+  "BC019": 108,
+  "BC018": 108,
+  "BC001": 91,
+  "BC013": 91,
+  "BC011": 74,
+  "BC030": 16,
+  "BC014": 15,
+  "BC012": 11,
+  "BC022": 6,
+  "BC031": 5,
+  "BC020": 5,
+  "BC008": 4,
+  "BC021": 3,
+  "BC007": 2,
+  "BC015": 2,
+  "BC023": 2
+ },
+ "flagged_pairs_by_rule": {
+  "BC019": 77,
+  "BC006": 73,
+  "BC005": 69,
+  "BC004": 65,
+  "BC002": 54,
+  "BC010": 52,
+  "BC003": 41,
+  "BC011": 41,
+  "BC018": 39,
+  "BC001": 28,
+  "BC013": 18,
+  "BC030": 14,
+  "BC014": 10,
+  "BC012": 8,
+  "BC031": 5,
+  "BC008": 4,
+  "BC020": 4,
+  "BC022": 3,
+  "BC021": 3,
+  "BC007": 2,
+  "BC015": 1,
+  "BC023": 1
+ },
+ "by_library": {
+  "requests": {
+   "pairs_checked": 96,
+   "flagged": 16
+  },
+  "urllib3": {
+   "pairs_checked": 86,
+   "flagged": 20
+  },
+  "click": {
+   "pairs_checked": 61,
+   "flagged": 7
+  },
+  "flask": {
+   "pairs_checked": 45,
+   "flagged": 7
+  },
+  "jinja2": {
+   "pairs_checked": 31,
+   "flagged": 7
+  },
+  "werkzeug": {
+   "pairs_checked": 80,
+   "flagged": 13
+  },
+  "itsdangerous": {
+   "pairs_checked": 19,
+   "flagged": 2
+  },
+  "attrs": {
+   "pairs_checked": 33,
+   "flagged": 4
+  },
+  "packaging": {
+   "pairs_checked": 50,
+   "flagged": 5
+  },
+  "rich": {
+   "pairs_checked": 193,
+   "flagged": 45
+  },
+  "httpx": {
+   "pairs_checked": 67,
+   "flagged": 16
+  },
+  "httpcore": {
+   "pairs_checked": 63,
+   "flagged": 12
+  },
+  "h11": {
+   "pairs_checked": 12,
+   "flagged": 0
+  },
+  "pydantic": {
+   "pairs_checked": 107,
+   "flagged": 22
+  },
+  "starlette": {
+   "pairs_checked": 200,
+   "flagged": 38
+  },
+  "anyio": {
+   "pairs_checked": 54,
+   "flagged": 14
+  },
+  "typer": {
+   "pairs_checked": 92,
+   "flagged": 7
+  },
+  "tenacity": {
+   "pairs_checked": 40,
+   "flagged": 6
+  },
+  "cachetools": {
+   "pairs_checked": 96,
+   "flagged": 10
+  },
+  "pluggy": {
+   "pairs_checked": 22,
+   "flagged": 0
+  },
+  "tomlkit": {
+   "pairs_checked": 57,
+   "flagged": 5
+  },
+  "marshmallow": {
+   "pairs_checked": 162,
+   "flagged": 16
+  },
+  "structlog": {
+   "pairs_checked": 42,
+   "flagged": 6
+  },
+  "arrow": {
+   "pairs_checked": 57,
+   "flagged": 6
+  },
+  "platformdirs": {
+   "pairs_checked": 102,
+   "flagged": 1
+  },
+  "filelock": {
+   "pairs_checked": 158,
+   "flagged": 6
+  },
+  "idna": {
+   "pairs_checked": 43,
+   "flagged": 4
+  },
+  "more-itertools": {
+   "pairs_checked": 50,
+   "flagged": 5
+  },
+  "tqdm": {
+   "pairs_checked": 147,
+   "flagged": 20
+  },
+  "pyparsing": {
+   "pairs_checked": 56,
+   "flagged": 19
+  }
+ }
+}

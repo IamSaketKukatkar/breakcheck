@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "breakcheck",
+          "version": "0.1.0",
+          "informationUri": "https://github.com/IamSaketKukatkar/breakcheck",
+          "rules": [
+            {
+              "id": "BC030",
+              "name": "BaseClassRemoved",
+              "shortDescription": {
+                "text": "Base class removed"
+              },
+              "fullDescription": {
+                "text": "Base class removed. isinstance / issubclass checks against that base become False and inherited members disappear."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "level": "breaking",
+                "slug": "base-class-removed"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "BC030",
+          "ruleIndex": 0,
+          "level": "error",
+          "message": {
+            "text": "werkzeug.datastructures.Headers: `werkzeug.datastructures.Headers` no longer inherits from `collections.abc.MutableMapping` (and 5 more above it). isinstance / issubclass checks against that base become False and inherited members disappear."
+          },
+          "partialFingerprints": {
+            "breakcheck/v1": "50b7a9f292e117e2"
+          },
+          "properties": {
+            "symbol": "werkzeug.datastructures.Headers",
+            "old": "class Headers(collections.abc.MutableMapping)",
+            "new": "class Headers",
+            "aliases": [
+              "werkzeug.datastructures.headers.Headers"
+            ]
+          },
+          "locations": [
+            {
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "werkzeug.datastructures.Headers"
+                }
+              ],
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "werkzeug/datastructures/headers.py"
+                },
+                "region": {
+                  "startLine": 20
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "properties": {
+        "oldVersion": "3.1.1",
+        "newVersion": "3.1.2",
+        "semverVerdict": "violation",
+        "semverReason": "3.1.1 -> 3.1.2 is a patch bump, but 1 breaking change was detected. Semver asks for a major bump."
+      }
+    }
+  ]
+}

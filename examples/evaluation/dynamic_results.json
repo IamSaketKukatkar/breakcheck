@@ -1,0 +1,181 @@
+{
+ "python": "3.12.16",
+ "rows": [
+  {
+   "library": "click",
+   "old": "8.0.4",
+   "new": "8.1.0",
+   "rule": "BC003",
+   "symbol": "click.get_os_args",
+   "expect": "breaks",
+   "old_run": "passes",
+   "new_run": "fails: AttributeError: module 'click' has no attribute 'get_os_args'",
+   "verdict": "confirmed"
+  },
+  {
+   "library": "more-itertools",
+   "old": "8.6.0",
+   "new": "8.7.0",
+   "rule": "BC019",
+   "symbol": "more_itertools.sort_together",
+   "expect": "breaks",
+   "old_run": "passes",
+   "new_run": "fails: TypeError: 'bool' object is not callable",
+   "verdict": "confirmed"
+  },
+  {
+   "library": "more-itertools",
+   "old": "10.8.0",
+   "new": "11.0.0",
+   "rule": "BC003",
+   "symbol": "more_itertools.more.zip_equal",
+   "expect": "breaks",
+   "old_run": "passes",
+   "new_run": "fails: ImportError: cannot import name 'zip_equal' from 'more_itertools'",
+   "verdict": "confirmed"
+  },
+  {
+   "library": "idna",
+   "old": "3.14",
+   "new": "3.15",
+   "rule": "BC018",
+   "symbol": "idna.valid_string_length",
+   "expect": "breaks",
+   "old_run": "passes",
+   "new_run": "fails: TypeError: valid_string_length() got an unexpected keyword argument 'label'",
+   "verdict": "confirmed"
+  },
+  {
+   "library": "cachetools",
+   "old": "5.5.2",
+   "new": "6.0.0",
+   "rule": "BC002",
+   "symbol": "cachetools.MRUCache",
+   "expect": "breaks",
+   "old_run": "passes",
+   "new_run": "fails: ImportError: cannot import name 'MRUCache' from 'cachetools'",
+   "verdict": "confirmed"
+  },
+  {
+   "library": "urllib3",
+   "old": "2.5.0",
+   "new": "2.6.0",
+   "rule": "BC005",
+   "symbol": "urllib3.BaseHTTPResponse.getheaders",
+   "expect": "breaks",
+   "old_run": "passes",
+   "new_run": "fails: AttributeError: 'HTTPResponse' object has no attribute 'getheaders'. Did you mean: 'headers'?",
+   "verdict": "confirmed"
+  },
+  {
+   "library": "attrs",
+   "old": "23.2.0",
+   "new": "24.1.0",
+   "rule": "BC003",
+   "symbol": "attr.validators.provides",
+   "expect": "breaks",
+   "old_run": "passes",
+   "new_run": "fails: AttributeError: module 'attr.validators' has no attribute 'provides'",
+   "verdict": "confirmed"
+  },
+  {
+   "library": "structlog",
+   "old": "24.2.0",
+   "new": "24.3.0",
+   "rule": "BC013",
+   "symbol": "structlog.tracebacks.ExceptionDictTransformer.__init__",
+   "expect": "breaks",
+   "old_run": "passes",
+   "new_run": "fails: TypeError: ExceptionDictTransformer.__init__() takes 1 positional argument but 2 were given",
+   "verdict": "confirmed"
+  },
+  {
+   "library": "tqdm",
+   "old": "4.66.0",
+   "new": "4.66.1",
+   "rule": "BC018",
+   "symbol": "tqdm.utils.envwrap",
+   "expect": "breaks",
+   "old_run": "passes",
+   "new_run": "fails: TypeError: envwrap() got an unexpected keyword argument 'case_sensitive'",
+   "verdict": "confirmed"
+  },
+  {
+   "library": "structlog",
+   "old": "25.4.0",
+   "new": "25.5.0",
+   "rule": "BC012",
+   "symbol": "structlog.dev.ConsoleRenderer.__init__",
+   "expect": "breaks",
+   "old_run": "passes",
+   "new_run": "passes",
+   "verdict": "not confirmed"
+  },
+  {
+   "library": "cachetools",
+   "old": "2.1.0",
+   "new": "3.0.0",
+   "rule": "BC010",
+   "symbol": "cachetools.Cache.__init__",
+   "expect": "breaks",
+   "old_run": "fails: AttributeError: module 'collections' has no attribute 'MutableMapping'",
+   "new_run": "fails: AttributeError: module 'collections' has no attribute 'MutableMapping'",
+   "verdict": "inconclusive"
+  },
+  {
+   "library": "more-itertools",
+   "old": "8.14.0",
+   "new": "9.0.0",
+   "rule": "BC003",
+   "symbol": "more_itertools.collate",
+   "expect": "breaks",
+   "old_run": "passes",
+   "new_run": "fails: ImportError: cannot import name 'collate' from 'more_itertools'",
+   "verdict": "confirmed"
+  },
+  {
+   "library": "anyio",
+   "old": "1.2.1",
+   "new": "1.2.2",
+   "rule": "BC002",
+   "symbol": "anyio.abc.SocketStream",
+   "expect": "breaks",
+   "old_run": "passes",
+   "new_run": "fails: ImportError: cannot import name 'IPAddressType' from 'anyio.abc'",
+   "verdict": "confirmed"
+  },
+  {
+   "library": "werkzeug",
+   "old": "3.1.1",
+   "new": "3.1.2",
+   "rule": "BC030",
+   "symbol": "werkzeug.datastructures.Headers",
+   "expect": "breaks",
+   "old_run": "passes",
+   "new_run": "fails: AssertionError",
+   "verdict": "confirmed"
+  },
+  {
+   "library": "pyparsing",
+   "old": "3.0.1",
+   "new": "3.0.2",
+   "rule": "BC002",
+   "symbol": "pyparsing.helpers.IndentedBlock",
+   "expect": "still-works",
+   "old_run": "passes",
+   "new_run": "passes",
+   "verdict": "false positive confirmed"
+  },
+  {
+   "library": "filelock",
+   "old": "3.0.6",
+   "new": "3.0.8",
+   "rule": "BC006",
+   "symbol": "filelock.BaseFileLock.lock",
+   "expect": "still-works",
+   "old_run": "passes",
+   "new_run": "passes",
+   "verdict": "false positive confirmed"
+  }
+ ]
+}

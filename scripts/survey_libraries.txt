@@ -1,0 +1,33 @@
+# One PyPI project per line: name, optional "<N" to stay below major version N,
+# optional "import=a,b" when the import name differs from the project name.
+# All are pure-Python libraries with a long release history.
+requests
+urllib3
+click
+flask
+jinja2
+werkzeug
+itsdangerous
+attrs import=attr,attrs
+packaging
+rich
+httpx
+httpcore
+h11
+pydantic <2
+starlette
+anyio
+typer
+tenacity
+cachetools
+pluggy
+tomlkit
+marshmallow
+structlog
+arrow
+platformdirs
+filelock
+idna
+more-itertools
+tqdm
+pyparsing

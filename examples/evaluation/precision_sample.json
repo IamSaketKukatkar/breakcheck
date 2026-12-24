@@ -1,0 +1,576 @@
+{
+ "note": "Held-out precision sample. Drawn on 24 Dec 2026 with random.seed(2026) AFTER the rules were frozen: 50 release pairs sampled without replacement from the 339 pairs the survey flagged (verdict 'violation', no unparsed files), then one breaking finding picked at random from each pair. Every row was checked by hand against the two unpacked source trees and the project's changelog. Verdicts: 'real' = the change exists in the source and a caller using the name as described breaks; 'real-internal' = the change exists, but the name looks internal by intent although it is public by the naming rule (undocumented helper, compat shim, name shipped by accident); 'tool-error' = code using the name keeps working.",
+ "population_pairs": 339,
+ "sample": 50,
+ "counts": {
+  "real": 28,
+  "real-internal": 18,
+  "tool-error": 4
+ },
+ "precision_real_change": {
+  "value": 92.0,
+  "wilson95": [
+   81.2,
+   96.8
+  ]
+ },
+ "precision_intended_public_only": {
+  "value": 56.0,
+  "wilson95": [
+   42.3,
+   68.8
+  ]
+ },
+ "rows": [
+  {
+   "n": 1,
+   "library": "werkzeug",
+   "old": "0.15.2",
+   "new": "0.15.3",
+   "bump": "patch",
+   "rule": "BC006",
+   "symbol": "werkzeug.routing.Rule.BuilderCompiler",
+   "verdict": "real-internal",
+   "evidence": "Nested helper class Rule.BuilderCompiler deleted from routing.py; undocumented."
+  },
+  {
+   "n": 2,
+   "library": "pydantic",
+   "old": "1.3",
+   "new": "1.4",
+   "bump": "minor",
+   "rule": "BC002",
+   "symbol": "pydantic.UrlHostTldError",
+   "verdict": "tool-error",
+   "evidence": "Class still defined in pydantic.errors and still reachable as pydantic.UrlHostTldError through the star import; 1.4 only added an __all__ to pydantic/__init__.py that does not list it."
+  },
+  {
+   "n": 3,
+   "library": "marshmallow",
+   "old": "0.5.1",
+   "new": "0.5.2",
+   "bump": "patch",
+   "rule": "BC004",
+   "symbol": "marshmallow.compat.LINUX",
+   "verdict": "real-internal",
+   "evidence": "LINUX constant deleted from the compat helper module."
+  },
+  {
+   "n": 4,
+   "library": "marshmallow",
+   "old": "2.2.1",
+   "new": "2.3.0",
+   "bump": "minor",
+   "rule": "BC019",
+   "symbol": "marshmallow.fields.Field.__init__",
+   "verdict": "real",
+   "evidence": "dump_to inserted before error in Field.__init__; later positional arguments shift."
+  },
+  {
+   "n": 5,
+   "library": "pyparsing",
+   "old": "3.0.7",
+   "new": "3.0.8",
+   "bump": "patch",
+   "rule": "BC006",
+   "symbol": "pyparsing.ParserElement.re",
+   "verdict": "real-internal",
+   "evidence": "self.re = None no longer set in ParserElement.__init__; only Regex sets it now."
+  },
+  {
+   "n": 6,
+   "library": "jinja2",
+   "old": "2.10.3",
+   "new": "2.11.0",
+   "bump": "minor",
+   "rule": "BC005",
+   "symbol": "jinja2.optimizer.Optimizer.visit_FloorDiv",
+   "verdict": "real-internal",
+   "evidence": "Optimizer rewritten; the visit_* aliases are gone. Internal visitor methods."
+  },
+  {
+   "n": 7,
+   "library": "rich",
+   "old": "10.2.2",
+   "new": "10.3.0",
+   "bump": "minor",
+   "rule": "BC013",
+   "symbol": "rich.screen.Screen.__init__",
+   "verdict": "real",
+   "evidence": "renderable parameter replaced by *renderables; Screen(renderable=...) fails."
+  },
+  {
+   "n": 8,
+   "library": "tqdm",
+   "old": "4.30.0",
+   "new": "4.31.0",
+   "bump": "minor",
+   "rule": "BC019",
+   "symbol": "tqdm.tqdm.__init__",
+   "verdict": "real",
+   "evidence": "write_bytes inserted in the middle of tqdm.__init__'s positional parameters."
+  },
+  {
+   "n": 9,
+   "library": "tqdm",
+   "old": "4.66.0",
+   "new": "4.66.1",
+   "bump": "patch",
+   "rule": "BC018",
+   "symbol": "tqdm.utils.envwrap",
+   "verdict": "real",
+   "evidence": "envwrap lost case_sensitive and literal_eval parameters."
+  },
+  {
+   "n": 10,
+   "library": "platformdirs",
+   "old": "2.0.2",
+   "new": "2.1.0",
+   "bump": "minor",
+   "rule": "BC004",
+   "symbol": "platformdirs.unicode",
+   "verdict": "real-internal",
+   "evidence": "Python 2 compat name 'unicode = str' deleted; never meant as API."
+  },
+  {
+   "n": 11,
+   "library": "anyio",
+   "old": "1.2.1",
+   "new": "1.2.2",
+   "bump": "patch",
+   "rule": "BC002",
+   "symbol": "anyio.abc.SocketStream",
+   "verdict": "real",
+   "evidence": "The 1.2.2 wheel ships both anyio/abc.py and an anyio/abc/ package; the package wins on import and has no SocketStream. Confirmed by running it (see dynamic check)."
+  },
+  {
+   "n": 12,
+   "library": "idna",
+   "old": "3.14",
+   "new": "3.15",
+   "bump": "minor",
+   "rule": "BC018",
+   "symbol": "idna.valid_string_length",
+   "verdict": "real",
+   "evidence": "Parameter label renamed to domain; keyword callers break."
+  },
+  {
+   "n": 13,
+   "library": "arrow",
+   "old": "0.3.2",
+   "new": "0.3.3",
+   "bump": "patch",
+   "rule": "BC023",
+   "symbol": "arrow.formatter.DateTimeFormatter.format",
+   "verdict": "real",
+   "evidence": "format changed from classmethod to instance method (the class now takes a locale)."
+  },
+  {
+   "n": 14,
+   "library": "tomlkit",
+   "old": "0.5.3",
+   "new": "0.5.4",
+   "bump": "patch",
+   "rule": "BC011",
+   "symbol": "tomlkit.items.DateTime.__init__",
+   "verdict": "real",
+   "evidence": "DateTime.__init__ now requires year, month, day, ... before trivia and raw."
+  },
+  {
+   "n": 15,
+   "library": "tqdm",
+   "old": "2.0.0",
+   "new": "2.2.3",
+   "bump": "minor",
+   "rule": "BC006",
+   "symbol": "tqdm.tqdm.file",
+   "verdict": "real-internal",
+   "evidence": "self.file no longer stored on the progress bar object."
+  },
+  {
+   "n": 16,
+   "library": "anyio",
+   "old": "4.12.1",
+   "new": "4.13.0",
+   "bump": "minor",
+   "rule": "BC011",
+   "symbol": "anyio.functools.AsyncCacheInfo.__init__",
+   "verdict": "real-internal",
+   "evidence": "New required field ttl on a result type; callers normally only read it."
+  },
+  {
+   "n": 17,
+   "library": "rich",
+   "old": "13.1.0",
+   "new": "13.2.0",
+   "bump": "minor",
+   "rule": "BC018",
+   "symbol": "rich.markdown.Heading.__init__",
+   "verdict": "real-internal",
+   "evidence": "Heading.__init__(level) became Heading.__init__(tag); markdown element class."
+  },
+  {
+   "n": 18,
+   "library": "requests",
+   "old": "0.11.1",
+   "new": "0.11.2",
+   "bump": "patch",
+   "rule": "BC019",
+   "symbol": "requests.Request.__init__",
+   "verdict": "real",
+   "evidence": "prefetch inserted before existing positional parameters of Request.__init__."
+  },
+  {
+   "n": 19,
+   "library": "tqdm",
+   "old": "4.53.0",
+   "new": "4.54.0",
+   "bump": "minor",
+   "rule": "BC005",
+   "symbol": "tqdm.tqdm.get_new",
+   "verdict": "real-internal",
+   "evidence": "Classmethod get_new deleted; helper used by subclasses inside tqdm."
+  },
+  {
+   "n": 20,
+   "library": "click",
+   "old": "8.1.3",
+   "new": "8.1.4",
+   "bump": "patch",
+   "rule": "BC018",
+   "symbol": "click.Path.coerce_path_result",
+   "verdict": "real-internal",
+   "evidence": "Parameter rv renamed to value on a helper method normally called by click itself."
+  },
+  {
+   "n": 21,
+   "library": "jinja2",
+   "old": "3.1.4",
+   "new": "3.1.5",
+   "bump": "patch",
+   "rule": "BC005",
+   "symbol": "jinja2.sandbox.SandboxedEnvironment.format_string",
+   "verdict": "real",
+   "evidence": "SandboxedEnvironment.format_string deleted in the 3.1.5 security fix."
+  },
+  {
+   "n": 22,
+   "library": "httpcore",
+   "old": "0.12.0",
+   "new": "0.12.1",
+   "bump": "patch",
+   "rule": "BC019",
+   "symbol": "httpcore.AsyncConnectionPool.__init__",
+   "verdict": "real",
+   "evidence": "retries inserted before backend in AsyncConnectionPool.__init__."
+  },
+  {
+   "n": 23,
+   "library": "jinja2",
+   "old": "2.8.1",
+   "new": "2.9",
+   "bump": "minor",
+   "rule": "BC018",
+   "symbol": "jinja2.utils.urlize",
+   "verdict": "real",
+   "evidence": "urlize parameter nofollow replaced by rel."
+  },
+  {
+   "n": 24,
+   "library": "typer",
+   "old": "0.15.1",
+   "new": "0.15.2",
+   "bump": "patch",
+   "rule": "BC003",
+   "symbol": "typer.rich_utils.print_with_rich",
+   "verdict": "real-internal",
+   "evidence": "print_with_rich deleted from typer.rich_utils (helper module)."
+  },
+  {
+   "n": 25,
+   "library": "requests",
+   "old": "2.2.1",
+   "new": "2.3.0",
+   "bump": "minor",
+   "rule": "BC003",
+   "symbol": "requests.utils.except_on_missing_scheme",
+   "verdict": "real",
+   "evidence": "requests.utils.except_on_missing_scheme deleted."
+  },
+  {
+   "n": 26,
+   "library": "pydantic",
+   "old": "0.9",
+   "new": "0.9.1",
+   "bump": "patch",
+   "rule": "BC011",
+   "symbol": "pydantic.validators.uuid_validator",
+   "verdict": "real-internal",
+   "evidence": "Validator function gained required parameters; called by pydantic itself."
+  },
+  {
+   "n": 27,
+   "library": "rich",
+   "old": "9.10.0",
+   "new": "9.11.0",
+   "bump": "minor",
+   "rule": "BC006",
+   "symbol": "rich.progress.Progress.transient",
+   "verdict": "real-internal",
+   "evidence": "Progress no longer stores self.transient (moved to the Live object)."
+  },
+  {
+   "n": 28,
+   "library": "starlette",
+   "old": "0.12.0",
+   "new": "0.12.1",
+   "bump": "patch",
+   "rule": "BC011",
+   "symbol": "starlette.middleware.errors.ServerErrorMiddleware.generate_frame_html",
+   "verdict": "real-internal",
+   "evidence": "generate_frame_html gained a required parameter; helper method of the middleware."
+  },
+  {
+   "n": 29,
+   "library": "httpx",
+   "old": "0.7.2",
+   "new": "0.7.3",
+   "bump": "patch",
+   "rule": "BC013",
+   "symbol": "httpx.client.BaseClient.__init__",
+   "verdict": "real",
+   "evidence": "BaseClient.__init__ parameters became keyword-only."
+  },
+  {
+   "n": 30,
+   "library": "starlette",
+   "old": "0.1.6",
+   "new": "0.1.7",
+   "bump": "patch",
+   "rule": "BC001",
+   "symbol": "starlette.middleware.database",
+   "verdict": "real",
+   "evidence": "Module starlette/middleware/database.py deleted."
+  },
+  {
+   "n": 31,
+   "library": "starlette",
+   "old": "0.3.2",
+   "new": "0.3.3",
+   "bump": "patch",
+   "rule": "BC014",
+   "symbol": "starlette.websockets.WebSocket.__init__",
+   "verdict": "real",
+   "evidence": "receive and send lost their defaults in WebSocket.__init__."
+  },
+  {
+   "n": 32,
+   "library": "starlette",
+   "old": "0.8.4",
+   "new": "0.8.5",
+   "bump": "patch",
+   "rule": "BC019",
+   "symbol": "starlette.routing.replace_params",
+   "verdict": "real-internal",
+   "evidence": "replace_params gained a required parameter in the middle; routing helper."
+  },
+  {
+   "n": 33,
+   "library": "pyparsing",
+   "old": "2.1.8",
+   "new": "2.1.9",
+   "bump": "patch",
+   "rule": "BC006",
+   "symbol": "pyparsing.pyparsing_common.signedInteger",
+   "verdict": "real",
+   "evidence": "signedInteger renamed to signed_integer; the changelog lists the rename."
+  },
+  {
+   "n": 34,
+   "library": "click",
+   "old": "8.0.4",
+   "new": "8.1.0",
+   "bump": "minor",
+   "rule": "BC003",
+   "symbol": "click.get_os_args",
+   "verdict": "real",
+   "evidence": "Changelog: get_os_args is removed."
+  },
+  {
+   "n": 35,
+   "library": "pydantic",
+   "old": "1.10.4",
+   "new": "1.10.5",
+   "bump": "patch",
+   "rule": "BC002",
+   "symbol": "pydantic.utils.LimitedDict",
+   "verdict": "real",
+   "evidence": "LimitedDict deleted from pydantic.utils (it was listed in that module's __all__)."
+  },
+  {
+   "n": 36,
+   "library": "flask",
+   "old": "1.0.4",
+   "new": "1.1.0",
+   "bump": "minor",
+   "rule": "BC011",
+   "symbol": "flask.cli.run_command",
+   "verdict": "tool-error",
+   "evidence": "run_command is wrapped by @click.command; nobody calls the Python function directly, so its parameter list is not the call interface."
+  },
+  {
+   "n": 37,
+   "library": "filelock",
+   "old": "3.0.6",
+   "new": "3.0.8",
+   "bump": "patch",
+   "rule": "BC006",
+   "symbol": "filelock.BaseFileLock.lock",
+   "verdict": "tool-error",
+   "evidence": "self.lock belongs to a helper class defined inside acquire(); the extractor attributed it to BaseFileLock."
+  },
+  {
+   "n": 38,
+   "library": "structlog",
+   "old": "24.2.0",
+   "new": "24.3.0",
+   "bump": "minor",
+   "rule": "BC013",
+   "symbol": "structlog.tracebacks.ExceptionDictTransformer.__init__",
+   "verdict": "real",
+   "evidence": "__init__ parameters became keyword-only."
+  },
+  {
+   "n": 39,
+   "library": "httpcore",
+   "old": "0.14.3",
+   "new": "0.14.4",
+   "bump": "patch",
+   "rule": "BC019",
+   "symbol": "httpcore.AsyncHTTPProxy.__init__",
+   "verdict": "real",
+   "evidence": "http1 and http2 inserted before existing positional parameters."
+  },
+  {
+   "n": 40,
+   "library": "typer",
+   "old": "0.26.7",
+   "new": "0.26.8",
+   "bump": "patch",
+   "rule": "BC004",
+   "symbol": "typer.rich_utils.STYLE_METAVAR",
+   "verdict": "real-internal",
+   "evidence": "Style constant deleted from typer.rich_utils (helper module)."
+  },
+  {
+   "n": 41,
+   "library": "attrs",
+   "old": "16.0.0",
+   "new": "16.1.0",
+   "bump": "minor",
+   "rule": "BC018",
+   "symbol": "attr.has",
+   "verdict": "real",
+   "evidence": "Parameter cl renamed to cls; keyword callers break."
+  },
+  {
+   "n": 42,
+   "library": "pyparsing",
+   "old": "3.0.1",
+   "new": "3.0.2",
+   "bump": "patch",
+   "rule": "BC002",
+   "symbol": "pyparsing.helpers.IndentedBlock",
+   "verdict": "tool-error",
+   "evidence": "Class moved to pyparsing.core but helpers.py does 'from .core import *', so pyparsing.helpers.IndentedBlock still works. Confirmed by running it."
+  },
+  {
+   "n": 43,
+   "library": "more-itertools",
+   "old": "8.6.0",
+   "new": "8.7.0",
+   "bump": "minor",
+   "rule": "BC019",
+   "symbol": "more_itertools.sort_together",
+   "verdict": "real",
+   "evidence": "key inserted before reverse; sort_together(x, (0,), True) now passes True as key."
+  },
+  {
+   "n": 44,
+   "library": "pydantic",
+   "old": "0.0.6",
+   "new": "0.0.7",
+   "bump": "patch",
+   "rule": "BC007",
+   "symbol": "pydantic.fields.Shape.SEQUENCE",
+   "verdict": "real-internal",
+   "evidence": "Enum member Shape.SEQUENCE deleted; internal field-shape enum."
+  },
+  {
+   "n": 45,
+   "library": "requests",
+   "old": "2.13.0",
+   "new": "2.14.0",
+   "bump": "minor",
+   "rule": "BC011",
+   "symbol": "requests.utils.get_environ_proxies",
+   "verdict": "real",
+   "evidence": "get_environ_proxies gained a required no_proxy parameter."
+  },
+  {
+   "n": 46,
+   "library": "starlette",
+   "old": "0.5.4",
+   "new": "0.5.5",
+   "bump": "patch",
+   "rule": "BC006",
+   "symbol": "starlette.lifespan.LifespanContext.cleanup_timeout",
+   "verdict": "real",
+   "evidence": "cleanup_timeout renamed to shutdown_timeout."
+  },
+  {
+   "n": 47,
+   "library": "starlette",
+   "old": "0.5.1",
+   "new": "0.5.2",
+   "bump": "patch",
+   "rule": "BC004",
+   "symbol": "starlette.status.WS_1010_TLS_FAIL",
+   "verdict": "real",
+   "evidence": "Status constant WS_1010_TLS_FAIL deleted."
+  },
+  {
+   "n": 48,
+   "library": "tenacity",
+   "old": "6.0.0",
+   "new": "6.1.0",
+   "bump": "minor",
+   "rule": "BC018",
+   "symbol": "tenacity.AsyncRetrying.wraps",
+   "verdict": "real",
+   "evidence": "AsyncRetrying.wraps override deleted; inherited method names the parameter f, not fn."
+  },
+  {
+   "n": 49,
+   "library": "anyio",
+   "old": "1.2.2",
+   "new": "1.2.3",
+   "bump": "patch",
+   "rule": "BC001",
+   "symbol": "anyio.abc.streams",
+   "verdict": "real-internal",
+   "evidence": "Removes the anyio/abc/ package that 1.2.2 shipped by accident (see row 11)."
+  },
+  {
+   "n": 50,
+   "library": "flask",
+   "old": "2.0.3",
+   "new": "2.1.0",
+   "bump": "minor",
+   "rule": "BC003",
+   "symbol": "flask.safe_join",
+   "verdict": "real",
+   "evidence": "Changelog: safe_join is removed, use werkzeug.utils.safe_join."
+  }
+ ]
+}

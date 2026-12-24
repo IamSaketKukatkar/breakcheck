@@ -1,0 +1,8634 @@
+[
+{
+"library": "requests",
+"old": "0.10.6",
+"new": "0.10.7",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "requests.Session.__init__"
+}
+]
+},
+{
+"library": "requests",
+"old": "0.11.1",
+"new": "0.11.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "requests.Request.__init__"
+}
+]
+},
+{
+"library": "requests",
+"old": "1.0.3",
+"new": "1.0.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "requests.PreparedRequest.allow_redirects"
+},
+{
+"rule": "BC006",
+"symbol": "requests.PreparedRequest.auth"
+},
+{
+"rule": "BC006",
+"symbol": "requests.PreparedRequest.params"
+},
+{
+"rule": "BC006",
+"symbol": "requests.PreparedRequest.proxies"
+},
+{
+"rule": "BC010",
+"symbol": "requests.Request.__init__"
+}
+]
+},
+{
+"library": "requests",
+"old": "1.0.4",
+"new": "1.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "requests.utils.CERTIFI_BUNDLE_PATH"
+},
+{
+"rule": "BC004",
+"symbol": "requests.utils.POSSIBLE_CA_BUNDLE_PATHS"
+},
+{
+"rule": "BC003",
+"symbol": "requests.utils.get_os_ca_bundle_path"
+},
+{
+"rule": "BC004",
+"symbol": "requests.utils.path"
+}
+]
+},
+{
+"library": "requests",
+"old": "1.1.0",
+"new": "1.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "requests.Session.response"
+},
+{
+"rule": "BC004",
+"symbol": "requests.models.REDIRECT_STATI"
+}
+]
+},
+{
+"library": "requests",
+"old": "2.2.1",
+"new": "2.3.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "requests.utils.except_on_missing_scheme"
+}
+]
+},
+{
+"library": "requests",
+"old": "2.3.0",
+"new": "2.4.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "requests.structures.IteratorProxy"
+}
+]
+},
+{
+"library": "requests",
+"old": "2.4.1",
+"new": "2.4.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "requests.Request.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "requests.Session.request"
+}
+]
+},
+{
+"library": "requests",
+"old": "2.4.2",
+"new": "2.4.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC012",
+"symbol": "requests.Request.__init__"
+},
+{
+"rule": "BC012",
+"symbol": "requests.Session.request"
+}
+]
+},
+{
+"library": "requests",
+"old": "2.5.1",
+"new": "2.5.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_cpython"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_hpux"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_ironpython"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_jython"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_linux"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_osx"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_py24"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_py25"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_py26"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_py27"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_py30"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_py31"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_py32"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_py33"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_py34"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_pypy"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_solaris"
+},
+{
+"rule": "BC004",
+"symbol": "requests.compat.is_windows"
+}
+]
+},
+{
+"library": "requests",
+"old": "2.7.0",
+"new": "2.8.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "requests.auth.HTTPDigestAuth.chal"
+},
+{
+"rule": "BC006",
+"symbol": "requests.auth.HTTPDigestAuth.last_nonce"
+},
+{
+"rule": "BC006",
+"symbol": "requests.auth.HTTPDigestAuth.nonce_count"
+},
+{
+"rule": "BC006",
+"symbol": "requests.auth.HTTPDigestAuth.num_401_calls"
+},
+{
+"rule": "BC006",
+"symbol": "requests.auth.HTTPDigestAuth.pos"
+},
+{
+"rule": "BC004",
+"symbol": "requests.models.json_dumps"
+}
+]
+},
+{
+"library": "requests",
+"old": "2.10.0",
+"new": "2.11.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "requests.adapters.BaseAdapter.send"
+}
+]
+},
+{
+"library": "requests",
+"old": "2.13.0",
+"new": "2.14.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "requests.utils.get_environ_proxies"
+},
+{
+"rule": "BC011",
+"symbol": "requests.utils.should_bypass_proxies"
+}
+]
+},
+{
+"library": "requests",
+"old": "2.16.5",
+"new": "2.17.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "requests.Session.redirect_cache"
+},
+{
+"rule": "BC004",
+"symbol": "requests.sessions.REDIRECT_CACHE_SIZE"
+}
+]
+},
+{
+"library": "requests",
+"old": "2.17.3",
+"new": "2.18.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "requests.major"
+},
+{
+"rule": "BC004",
+"symbol": "requests.minor"
+},
+{
+"rule": "BC004",
+"symbol": "requests.urllib3_version"
+}
+]
+},
+{
+"library": "requests",
+"old": "2.25.1",
+"new": "2.26.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "requests.check_compatibility"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.7",
+"new": "1.7.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "urllib3.exceptions.PoolError.pool"
+},
+{
+"rule": "BC006",
+"symbol": "urllib3.exceptions.RequestError.url"
+},
+{
+"rule": "BC031",
+"symbol": "urllib3.exceptions.TimeoutError"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.7.1",
+"new": "1.8",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC012",
+"symbol": "urllib3.Timeout.__init__"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.8.2",
+"new": "1.8.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPConnection.tcp_nodelay"
+},
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPSConnection.conn_kw"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.8.3",
+"new": "1.9",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "urllib3.HTTPConnectionPool.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "urllib3.HTTPSConnectionPool.__init__"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.12",
+"new": "1.13",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "urllib3.contrib.appengine.is_prod_appengine_v1"
+},
+{
+"rule": "BC003",
+"symbol": "urllib3.contrib.appengine.is_prod_appengine_v2"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.14",
+"new": "1.15",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "urllib3.Retry.__init__"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.16",
+"new": "1.17",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "urllib3.util.Url.slots"
+},
+{
+"rule": "BC004",
+"symbol": "urllib3.util.ssl_.create_default_context"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.18.1",
+"new": "1.19",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "urllib3.Retry.is_forced_retry"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.20",
+"new": "1.21",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "urllib3.Retry.__init__"
+},
+{
+"rule": "BC008",
+"symbol": "urllib3.util.selectors.DefaultSelector"
+},
+{
+"rule": "BC003",
+"symbol": "urllib3.util.selectors.no_selector"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.22",
+"new": "1.23",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "urllib3.HTTPResponse.__init__"
+},
+{
+"rule": "BC001",
+"symbol": "urllib3.util.selectors"
+},
+{
+"rule": "BC018",
+"symbol": "urllib3.util.wait_for_read"
+},
+{
+"rule": "BC018",
+"symbol": "urllib3.util.wait_for_write"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.24.3",
+"new": "1.25.2",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "urllib3.HTTPSConnectionPool.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "urllib3.connection.HTTPSConnection.set_cert"
+},
+{
+"rule": "BC004",
+"symbol": "urllib3.util.ssl_.inet_pton"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.25.3",
+"new": "1.25.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "urllib3.util.url.SCHEME_REGEX"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.25.5",
+"new": "1.25.6",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "urllib3.util.url.ZONE_ID_CHARS"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.25.8",
+"new": "1.25.9",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPSConnection.assert_fingerprint"
+},
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPSConnection.assert_hostname"
+},
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPSConnection.auto_open"
+},
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPSConnection.ca_cert_dir"
+},
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPSConnection.ca_certs"
+},
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPSConnection.cert_file"
+},
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPSConnection.cert_reqs"
+},
+{
+"rule": "BC005",
+"symbol": "urllib3.connection.HTTPSConnection.connect"
+},
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPSConnection.is_verified"
+},
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPSConnection.key_file"
+},
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPSConnection.key_password"
+},
+{
+"rule": "BC005",
+"symbol": "urllib3.connection.HTTPSConnection.set_cert"
+},
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPSConnection.sock"
+},
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPSConnection.ssl_context"
+},
+{
+"rule": "BC006",
+"symbol": "urllib3.connection.HTTPSConnection.ssl_version"
+},
+{
+"rule": "BC002",
+"symbol": "urllib3.connection.UnverifiedHTTPSConnection"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.25.11",
+"new": "1.26.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC012",
+"symbol": "urllib3.Retry.__init__"
+},
+{
+"rule": "BC002",
+"symbol": "urllib3.exceptions.InvalidProxyConfigurationWarning"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "1.26.4",
+"new": "1.26.5",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "urllib3.util.url.SUBAUTHORITY_PAT"
+},
+{
+"rule": "BC004",
+"symbol": "urllib3.util.url.SUBAUTHORITY_RE"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "2.0.7",
+"new": "2.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "urllib3.contrib.securetransport"
+},
+{
+"rule": "BC004",
+"symbol": "urllib3.util.IS_SECURETRANSPORT"
+},
+{
+"rule": "BC004",
+"symbol": "urllib3.util.ssl_.IS_SECURETRANSPORT"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "2.2.1",
+"new": "2.2.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "urllib3.BaseHTTPResponse.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "urllib3.HTTPResponse.__init__"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "2.2.2",
+"new": "2.2.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "urllib3.http2.HTTP2Connection"
+},
+{
+"rule": "BC002",
+"symbol": "urllib3.http2.HTTP2Response"
+},
+{
+"rule": "BC005",
+"symbol": "urllib3.util.ssltransport.SSLTransport.selected_npn_protocol"
+}
+]
+},
+{
+"library": "urllib3",
+"old": "2.5.0",
+"new": "2.6.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "urllib3.BaseHTTPResponse.getheader"
+},
+{
+"rule": "BC005",
+"symbol": "urllib3.BaseHTTPResponse.getheaders"
+}
+]
+},
+{
+"library": "click",
+"old": "2.5",
+"new": "2.6",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "click.helpers"
+}
+]
+},
+{
+"library": "click",
+"old": "3.1",
+"new": "3.2",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "click.MultiCommand.handle_subcommand"
+}
+]
+},
+{
+"library": "click",
+"old": "7.0",
+"new": "7.1",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "click.Command.__init__"
+},
+{
+"rule": "BC004",
+"symbol": "click.testing.clickpkg"
+}
+]
+},
+{
+"library": "click",
+"old": "8.0.4",
+"new": "8.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "click.MultiCommand.resultcallback"
+},
+{
+"rule": "BC010",
+"symbol": "click.Parameter.__init__"
+},
+{
+"rule": "BC012",
+"symbol": "click.Path.__init__"
+},
+{
+"rule": "BC003",
+"symbol": "click.get_os_args"
+},
+{
+"rule": "BC003",
+"symbol": "click.get_terminal_size"
+},
+{
+"rule": "BC003",
+"symbol": "click.termui.get_terminal_size"
+},
+{
+"rule": "BC003",
+"symbol": "click.utils.get_os_args"
+}
+]
+},
+{
+"library": "click",
+"old": "8.1.1",
+"new": "8.1.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC012",
+"symbol": "click.Path.__init__"
+}
+]
+},
+{
+"library": "click",
+"old": "8.1.3",
+"new": "8.1.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "click.Path.coerce_path_result"
+}
+]
+},
+{
+"library": "click",
+"old": "8.1.8",
+"new": "8.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "click.Argument.make_metavar"
+},
+{
+"rule": "BC011",
+"symbol": "click.Choice.get_metavar"
+},
+{
+"rule": "BC011",
+"symbol": "click.Choice.get_missing_message"
+},
+{
+"rule": "BC018",
+"symbol": "click.CommandCollection.add_source"
+},
+{
+"rule": "BC011",
+"symbol": "click.DateTime.get_metavar"
+},
+{
+"rule": "BC011",
+"symbol": "click.ParamType.get_metavar"
+},
+{
+"rule": "BC011",
+"symbol": "click.ParamType.get_missing_message"
+},
+{
+"rule": "BC011",
+"symbol": "click.Parameter.make_metavar"
+},
+{
+"rule": "BC002",
+"symbol": "click.decorators.HelpOption"
+},
+{
+"rule": "BC019",
+"symbol": "click.progressbar"
+},
+{
+"rule": "BC018",
+"symbol": "click.testing.CliRunner.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "click.testing.CliRunner.mix_stderr"
+},
+{
+"rule": "BC011",
+"symbol": "click.testing.Result.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "click.testing.Result.__init__"
+}
+]
+},
+{
+"library": "flask",
+"old": "0.12.3",
+"new": "0.12.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "flask.json.tag"
+}
+]
+},
+{
+"library": "flask",
+"old": "1.0",
+"new": "1.0.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "flask.ext"
+},
+{
+"rule": "BC001",
+"symbol": "flask.exthook"
+}
+]
+},
+{
+"library": "flask",
+"old": "1.0.4",
+"new": "1.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "flask.Session"
+},
+{
+"rule": "BC011",
+"symbol": "flask.cli.run_command"
+},
+{
+"rule": "BC004",
+"symbol": "flask.json_available"
+}
+]
+},
+{
+"library": "flask",
+"old": "2.0.3",
+"new": "2.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "flask.Config.from_json"
+},
+{
+"rule": "BC003",
+"symbol": "flask.cli.call_factory"
+},
+{
+"rule": "BC010",
+"symbol": "flask.cli.find_app_by_string"
+},
+{
+"rule": "BC010",
+"symbol": "flask.cli.find_best_app"
+},
+{
+"rule": "BC010",
+"symbol": "flask.cli.locate_app"
+},
+{
+"rule": "BC011",
+"symbol": "flask.cli.run_command"
+},
+{
+"rule": "BC003",
+"symbol": "flask.helpers.safe_join"
+},
+{
+"rule": "BC003",
+"symbol": "flask.helpers.total_seconds"
+},
+{
+"rule": "BC003",
+"symbol": "flask.safe_join"
+}
+]
+},
+{
+"library": "flask",
+"old": "2.1.2",
+"new": "2.1.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "flask.typing.HeaderName"
+},
+{
+"rule": "BC004",
+"symbol": "flask.typing.StatusCode"
+}
+]
+},
+{
+"library": "flask",
+"old": "2.1.3",
+"new": "2.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "flask.Blueprint.warn_on_modifications"
+},
+{
+"rule": "BC005",
+"symbol": "flask.Flask.preserve_context_on_exception"
+},
+{
+"rule": "BC005",
+"symbol": "flask.Flask.try_trigger_before_first_request_functions"
+},
+{
+"rule": "BC002",
+"symbol": "flask.cli.DispatchingApp"
+},
+{
+"rule": "BC005",
+"symbol": "flask.cli.FlaskGroup.main"
+},
+{
+"rule": "BC010",
+"symbol": "flask.cli.run_command"
+},
+{
+"rule": "BC010",
+"symbol": "flask.cli.show_server_banner"
+},
+{
+"rule": "BC010",
+"symbol": "flask.cli.show_server_banner"
+},
+{
+"rule": "BC005",
+"symbol": "flask.ctx.RequestContext.auto_pop"
+},
+{
+"rule": "BC005",
+"symbol": "flask.ctx.RequestContext.g"
+},
+{
+"rule": "BC006",
+"symbol": "flask.ctx.RequestContext.preserved"
+},
+{
+"rule": "BC003",
+"symbol": "flask.debughelpers.explain_ignored_app_run"
+},
+{
+"rule": "BC013",
+"symbol": "flask.json.dump"
+},
+{
+"rule": "BC013",
+"symbol": "flask.json.dumps"
+},
+{
+"rule": "BC013",
+"symbol": "flask.json.load"
+},
+{
+"rule": "BC013",
+"symbol": "flask.json.loads"
+},
+{
+"rule": "BC004",
+"symbol": "flask.json.request"
+},
+{
+"rule": "BC010",
+"symbol": "flask.send_file"
+},
+{
+"rule": "BC010",
+"symbol": "flask.send_file"
+},
+{
+"rule": "BC010",
+"symbol": "flask.send_file"
+},
+{
+"rule": "BC004",
+"symbol": "flask.typing.ViewCallable"
+},
+{
+"rule": "BC002",
+"symbol": "flask.views.MethodViewType"
+}
+]
+},
+{
+"library": "flask",
+"old": "2.2.5",
+"new": "2.3.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "flask.Blueprint.before_app_first_request"
+},
+{
+"rule": "BC005",
+"symbol": "flask.Blueprint.json_decoder"
+},
+{
+"rule": "BC005",
+"symbol": "flask.Blueprint.json_encoder"
+},
+{
+"rule": "BC005",
+"symbol": "flask.Flask.before_first_request"
+},
+{
+"rule": "BC006",
+"symbol": "flask.Flask.before_first_request_funcs"
+},
+{
+"rule": "BC005",
+"symbol": "flask.Flask.env"
+},
+{
+"rule": "BC022",
+"symbol": "flask.Flask.jinja_env"
+},
+{
+"rule": "BC005",
+"symbol": "flask.Flask.json_decoder"
+},
+{
+"rule": "BC005",
+"symbol": "flask.Flask.json_encoder"
+},
+{
+"rule": "BC022",
+"symbol": "flask.Flask.logger"
+},
+{
+"rule": "BC022",
+"symbol": "flask.Flask.name"
+},
+{
+"rule": "BC005",
+"symbol": "flask.Flask.propagate_exceptions"
+},
+{
+"rule": "BC005",
+"symbol": "flask.Flask.send_file_max_age_default"
+},
+{
+"rule": "BC005",
+"symbol": "flask.Flask.session_cookie_name"
+},
+{
+"rule": "BC005",
+"symbol": "flask.Flask.templates_auto_reload"
+},
+{
+"rule": "BC005",
+"symbol": "flask.Flask.use_x_sendfile"
+},
+{
+"rule": "BC003",
+"symbol": "flask.helpers.get_env"
+},
+{
+"rule": "BC002",
+"symbol": "flask.json.Flask"
+},
+{
+"rule": "BC002",
+"symbol": "flask.json.JSONDecoder"
+},
+{
+"rule": "BC002",
+"symbol": "flask.json.JSONEncoder"
+},
+{
+"rule": "BC003",
+"symbol": "flask.json.htmlsafe_dump"
+},
+{
+"rule": "BC003",
+"symbol": "flask.json.htmlsafe_dumps"
+},
+{
+"rule": "BC022",
+"symbol": "flask.scaffold.Scaffold.jinja_loader"
+},
+{
+"rule": "BC006",
+"symbol": "flask.scaffold.Scaffold.json_decoder"
+},
+{
+"rule": "BC006",
+"symbol": "flask.scaffold.Scaffold.json_encoder"
+}
+]
+},
+{
+"library": "jinja2",
+"old": "2.8.1",
+"new": "2.9",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "jinja2.compiler.CodeGenerator.export_assigned_vars"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.compiler.CodeGenerator.function_scoping"
+},
+{
+"rule": "BC010",
+"symbol": "jinja2.compiler.CodeGenerator.macro_body"
+},
+{
+"rule": "BC018",
+"symbol": "jinja2.compiler.CodeGenerator.macro_def"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.compiler.CodeGenerator.make_assignment_frame"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.compiler.CodeGenerator.pop_scope"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.compiler.CodeGenerator.pull_locals"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.compiler.CodeGenerator.push_scope"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.compiler.CodeGenerator.unoptimize_scope"
+},
+{
+"rule": "BC006",
+"symbol": "jinja2.compiler.Frame.assigned_names"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.compiler.Frame.find_shadowed"
+},
+{
+"rule": "BC006",
+"symbol": "jinja2.compiler.Frame.identifiers"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.compiler.Frame.inspect"
+},
+{
+"rule": "BC002",
+"symbol": "jinja2.compiler.FrameIdentifierVisitor"
+},
+{
+"rule": "BC002",
+"symbol": "jinja2.compiler.Identifiers"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.compiler.unoptimize_before_dead_code"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.meta.TrackingCodeGenerator.pull_locals"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_If"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.parser.Parser.parse_add"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.parser.Parser.parse_div"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.parser.Parser.parse_floordiv"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.parser.Parser.parse_mod"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.parser.Parser.parse_mul"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.parser.Parser.parse_sub"
+},
+{
+"rule": "BC010",
+"symbol": "jinja2.runtime.Macro.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "jinja2.runtime.Macro.defaults"
+},
+{
+"rule": "BC004",
+"symbol": "jinja2.sandbox.has_format"
+},
+{
+"rule": "BC018",
+"symbol": "jinja2.utils.urlize"
+}
+]
+},
+{
+"library": "jinja2",
+"old": "2.9.6",
+"new": "2.10",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "jinja2.asyncsupport.AsyncLoopContext.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "jinja2.asyncsupport.AsyncLoopContext.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "jinja2.asyncsupport.make_async_loop_context"
+},
+{
+"rule": "BC019",
+"symbol": "jinja2.asyncsupport.make_async_loop_context"
+},
+{
+"rule": "BC019",
+"symbol": "jinja2.filters.do_indent"
+},
+{
+"rule": "BC011",
+"symbol": "jinja2.runtime.LoopContext.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "jinja2.runtime.LoopContext.__init__"
+}
+]
+},
+{
+"library": "jinja2",
+"old": "2.10.3",
+"new": "2.11.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "jinja2.Environment.exception_formatter"
+},
+{
+"rule": "BC006",
+"symbol": "jinja2.Environment.exception_handler"
+},
+{
+"rule": "BC010",
+"symbol": "jinja2.Environment.handle_exception"
+},
+{
+"rule": "BC010",
+"symbol": "jinja2.Environment.handle_exception"
+},
+{
+"rule": "BC018",
+"symbol": "jinja2.Environment.handle_exception"
+},
+{
+"rule": "BC006",
+"symbol": "jinja2.PackageLoader.filesystem_bound"
+},
+{
+"rule": "BC006",
+"symbol": "jinja2.PackageLoader.manager"
+},
+{
+"rule": "BC006",
+"symbol": "jinja2.PackageLoader.provider"
+},
+{
+"rule": "BC010",
+"symbol": "jinja2.asyncsupport.AsyncLoopContext.__init__"
+},
+{
+"rule": "BC010",
+"symbol": "jinja2.asyncsupport.AsyncLoopContext.__init__"
+},
+{
+"rule": "BC018",
+"symbol": "jinja2.asyncsupport.AsyncLoopContext.__init__"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.asyncsupport.AsyncLoopContext.loop"
+},
+{
+"rule": "BC002",
+"symbol": "jinja2.asyncsupport.AsyncLoopContextIterator"
+},
+{
+"rule": "BC002",
+"symbol": "jinja2.debug.ProcessedTraceback"
+},
+{
+"rule": "BC002",
+"symbol": "jinja2.debug.TracebackFrameProxy"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.debug.fake_exc_info"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.debug.get_jinja_locals"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.debug.make_frame_proxy"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.debug.make_traceback"
+},
+{
+"rule": "BC004",
+"symbol": "jinja2.debug.raise_helper"
+},
+{
+"rule": "BC018",
+"symbol": "jinja2.debug.tb_set_next"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.debug.translate_exception"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.debug.translate_syntax_error"
+},
+{
+"rule": "BC006",
+"symbol": "jinja2.nativetypes.NativeEnvironment.template_class"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.fold"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Add"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_And"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Call"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Compare"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_CondExpr"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Div"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Filter"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_FloorDiv"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Getattr"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Getitem"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Mod"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Mul"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Neg"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Not"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Or"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Pos"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Pow"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Sub"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.optimizer.Optimizer.visit_Test"
+}
+]
+},
+{
+"library": "jinja2",
+"old": "2.11.1",
+"new": "2.11.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "jinja2.PackageLoader.package_name"
+},
+{
+"rule": "BC010",
+"symbol": "jinja2.nativetypes.native_concat"
+}
+]
+},
+{
+"library": "jinja2",
+"old": "3.0.3",
+"new": "3.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "jinja2.Markup"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.contextfilter"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.contextfunction"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.debug.tb_set_next"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.environmentfilter"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.environmentfunction"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.escape"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.evalcontextfilter"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.evalcontextfunction"
+},
+{
+"rule": "BC002",
+"symbol": "jinja2.ext.AutoEscapeExtension"
+},
+{
+"rule": "BC002",
+"symbol": "jinja2.ext.WithExtension"
+},
+{
+"rule": "BC002",
+"symbol": "jinja2.ext.autoescape"
+},
+{
+"rule": "BC002",
+"symbol": "jinja2.ext.with_"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.filters.contextfilter"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.filters.environmentfilter"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.filters.evalcontextfilter"
+},
+{
+"rule": "BC006",
+"symbol": "jinja2.lexer.Lexer.lstrip_unless_re"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.runtime.unicode_join"
+},
+{
+"rule": "BC002",
+"symbol": "jinja2.utils.Markup"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.utils.contextfunction"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.utils.environmentfunction"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.utils.escape"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.utils.evalcontextfunction"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.utils.unicode_urlencode"
+}
+]
+},
+{
+"library": "jinja2",
+"old": "3.1.1",
+"new": "3.1.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "jinja2.Environment.overlay"
+}
+]
+},
+{
+"library": "jinja2",
+"old": "3.1.4",
+"new": "3.1.5",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC020",
+"symbol": "jinja2.filters.do_unique"
+},
+{
+"rule": "BC005",
+"symbol": "jinja2.sandbox.SandboxedEnvironment.format_string"
+},
+{
+"rule": "BC003",
+"symbol": "jinja2.sandbox.inspect_format_method"
+}
+]
+},
+{
+"library": "werkzeug",
+"old": "0.11.5",
+"new": "0.11.6",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "werkzeug.debug.DebuggedApplication.is_trusted"
+}
+]
+},
+{
+"library": "werkzeug",
+"old": "0.12",
+"new": "0.12.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC030",
+"symbol": "werkzeug.datastructures.Headers"
+}
+]
+},
+{
+"library": "werkzeug",
+"old": "0.12.1",
+"new": "0.12.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "werkzeug.security.safe_join"
+}
+]
+},
+{
+"library": "werkzeug",
+"old": "0.15.2",
+"new": "0.15.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "werkzeug.middleware.lint.GuardedIterator.next"
+},
+{
+"rule": "BC006",
+"symbol": "werkzeug.routing.Rule.BuilderCompiler"
+}
+]
+},
+{
+"library": "werkzeug",
+"old": "2.0.3",
+"new": "2.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "werkzeug.Request.disable_data_descriptor"
+},
+{
+"rule": "BC010",
+"symbol": "werkzeug.Response.freeze"
+},
+{
+"rule": "BC005",
+"symbol": "werkzeug.datastructures.CombinedMultiDict.has_key"
+},
+{
+"rule": "BC005",
+"symbol": "werkzeug.datastructures.Headers.has_key"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.datastructures.cache_property"
+},
+{
+"rule": "BC006",
+"symbol": "werkzeug.debug.DebuggedApplication.tracebacks"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.debug.Frame"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.debug.Traceback"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.debug.get_current_traceback"
+},
+{
+"rule": "BC014",
+"symbol": "werkzeug.debug.render_console_html"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.debug.tbtools.Frame"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.debug.tbtools.Group"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.debug.tbtools.Line"
+},
+{
+"rule": "BC004",
+"symbol": "werkzeug.debug.tbtools.SOURCE_LINE_HTML"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.debug.tbtools.Traceback"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.debug.tbtools.get_current_traceback"
+},
+{
+"rule": "BC005",
+"symbol": "werkzeug.exceptions.HTTPException.wrap"
+},
+{
+"rule": "BC001",
+"symbol": "werkzeug.filesystem"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.formparser.parse_multipart_headers"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.http.cookie_date"
+},
+{
+"rule": "BC010",
+"symbol": "werkzeug.local.LocalManager.__init__"
+},
+{
+"rule": "BC005",
+"symbol": "werkzeug.local.LocalManager.get_ident"
+},
+{
+"rule": "BC005",
+"symbol": "werkzeug.local.LocalManager.ident_func"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.local.get_ident"
+},
+{
+"rule": "BC004",
+"symbol": "werkzeug.local.greenlet_patched"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.security.pbkdf2_bin"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.security.pbkdf2_hex"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.security.safe_str_cmp"
+},
+{
+"rule": "BC006",
+"symbol": "werkzeug.serving.BaseWSGIServer.shutdown_signal"
+},
+{
+"rule": "BC004",
+"symbol": "werkzeug.serving.can_open_by_fd"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.serving.main"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.serving.run_with_reloader"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.urls.Href"
+},
+{
+"rule": "BC010",
+"symbol": "werkzeug.urls.url_decode"
+},
+{
+"rule": "BC010",
+"symbol": "werkzeug.urls.url_decode_stream"
+},
+{
+"rule": "BC010",
+"symbol": "werkzeug.urls.url_decode_stream"
+},
+{
+"rule": "BC010",
+"symbol": "werkzeug.urls.url_encode"
+},
+{
+"rule": "BC010",
+"symbol": "werkzeug.urls.url_encode_stream"
+},
+{
+"rule": "BC001",
+"symbol": "werkzeug.useragents"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.utils.ArgumentValidationError"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.utils.HTMLBuilder"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.utils.bind_arguments"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.utils.detect_utf_encoding"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.utils.escape"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.utils.format_string"
+},
+{
+"rule": "BC004",
+"symbol": "werkzeug.utils.html"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.utils.invalidate_cached_property"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.utils.unescape"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.utils.validate_arguments"
+},
+{
+"rule": "BC004",
+"symbol": "werkzeug.utils.xhtml"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.AcceptMixin"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.AuthorizationMixin"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.BaseRequest"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.BaseResponse"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.CommonRequestDescriptorsMixin"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.CommonResponseDescriptorsMixin"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.ETagRequestMixin"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.ETagResponseMixin"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.PlainRequest"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.ResponseStreamMixin"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.StreamOnlyMixin"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.UserAgentMixin"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.WWWAuthenticateMixin"
+},
+{
+"rule": "BC001",
+"symbol": "werkzeug.wrappers.accept"
+},
+{
+"rule": "BC001",
+"symbol": "werkzeug.wrappers.auth"
+},
+{
+"rule": "BC001",
+"symbol": "werkzeug.wrappers.base_request"
+},
+{
+"rule": "BC001",
+"symbol": "werkzeug.wrappers.base_response"
+},
+{
+"rule": "BC001",
+"symbol": "werkzeug.wrappers.common_descriptors"
+},
+{
+"rule": "BC001",
+"symbol": "werkzeug.wrappers.cors"
+},
+{
+"rule": "BC001",
+"symbol": "werkzeug.wrappers.etag"
+},
+{
+"rule": "BC001",
+"symbol": "werkzeug.wrappers.json"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.request.PlainRequest"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.request.StreamOnlyMixin"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.wrappers.response.ResponseStreamMixin"
+},
+{
+"rule": "BC001",
+"symbol": "werkzeug.wrappers.user_agent"
+}
+]
+},
+{
+"library": "werkzeug",
+"old": "2.1.2",
+"new": "2.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "werkzeug.http.parse_options_header"
+},
+{
+"rule": "BC018",
+"symbol": "werkzeug.local.Local.__call__"
+},
+{
+"rule": "BC004",
+"symbol": "werkzeug.routing.DEFAULT_CONVERTERS"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.routing.NumberConverter"
+},
+{
+"rule": "BC011",
+"symbol": "werkzeug.routing.RequestAliasRedirect.__init__"
+},
+{
+"rule": "BC005",
+"symbol": "werkzeug.routing.Rule.match"
+},
+{
+"rule": "BC005",
+"symbol": "werkzeug.routing.Rule.match_compare_key"
+},
+{
+"rule": "BC002",
+"symbol": "werkzeug.routing.ValidationError"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.routing.parse_rule"
+}
+]
+},
+{
+"library": "werkzeug",
+"old": "2.2.2",
+"new": "2.2.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "werkzeug.routing.rules.RulePart.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "werkzeug.routing.rules.RulePart.__init__"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.serving.prepare_socket"
+}
+]
+},
+{
+"library": "werkzeug",
+"old": "2.2.3",
+"new": "2.3.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC013",
+"symbol": "werkzeug.Client.delete_cookie"
+},
+{
+"rule": "BC013",
+"symbol": "werkzeug.Client.delete_cookie"
+},
+{
+"rule": "BC013",
+"symbol": "werkzeug.Client.set_cookie"
+},
+{
+"rule": "BC013",
+"symbol": "werkzeug.Client.set_cookie"
+},
+{
+"rule": "BC030",
+"symbol": "werkzeug.datastructures.Authorization"
+},
+{
+"rule": "BC030",
+"symbol": "werkzeug.datastructures.WWWAuthenticate"
+},
+{
+"rule": "BC018",
+"symbol": "werkzeug.datastructures.WWWAuthenticate.__init__"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.datastructures.auth_property"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.datastructures.cache_control_property"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.datastructures.csp_property"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.datastructures.is_immutable"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.formparser.exhaust_stream"
+},
+{
+"rule": "BC004",
+"symbol": "werkzeug.testapp.logo"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.testapp.render_testapp"
+},
+{
+"rule": "BC010",
+"symbol": "werkzeug.wsgi.LimitedStream.exhaust"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.wsgi.extract_path_info"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.wsgi.get_query_string"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.wsgi.get_script_name"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.wsgi.peek_path_info"
+},
+{
+"rule": "BC003",
+"symbol": "werkzeug.wsgi.pop_path_info"
+}
+]
+},
+{
+"library": "werkzeug",
+"old": "2.3.2",
+"new": "2.3.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "werkzeug.sansio.multipart.MultipartDecoder.last_newline"
+}
+]
+},
+{
+"library": "werkzeug",
+"old": "3.0.2",
+"new": "3.0.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "werkzeug.debug.DebuggedApplication.log_pin_request"
+}
+]
+},
+{
+"library": "werkzeug",
+"old": "3.0.6",
+"new": "3.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "werkzeug.datastructures.mixins.is_immutable"
+}
+]
+},
+{
+"library": "werkzeug",
+"old": "3.1.1",
+"new": "3.1.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC030",
+"symbol": "werkzeug.datastructures.Headers"
+}
+]
+},
+{
+"library": "werkzeug",
+"old": "3.1.4",
+"new": "3.1.5",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "werkzeug.sansio.multipart.MultipartDecoder.last_newline"
+}
+]
+},
+{
+"library": "itsdangerous",
+"old": "0.9",
+"new": "0.9.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "itsdangerous.BASE62ALPHA"
+}
+]
+},
+{
+"library": "itsdangerous",
+"old": "2.0.1",
+"new": "2.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "itsdangerous.JSONWebSignatureSerializer"
+},
+{
+"rule": "BC002",
+"symbol": "itsdangerous.TimedJSONWebSignatureSerializer"
+},
+{
+"rule": "BC004",
+"symbol": "itsdangerous.json"
+},
+{
+"rule": "BC001",
+"symbol": "itsdangerous.jws"
+}
+]
+},
+{
+"library": "attrs",
+"old": "16.0.0",
+"new": "16.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "attr.attributes"
+},
+{
+"rule": "BC018",
+"symbol": "attr.fields"
+},
+{
+"rule": "BC018",
+"symbol": "attr.has"
+}
+]
+},
+{
+"library": "attrs",
+"old": "18.1.0",
+"new": "18.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "attr.attributes"
+}
+]
+},
+{
+"library": "attrs",
+"old": "19.1.0",
+"new": "19.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "attr.Attribute.__init__"
+},
+{
+"rule": "BC005",
+"symbol": "attr.Attribute.convert"
+},
+{
+"rule": "BC010",
+"symbol": "attr.attr"
+}
+]
+},
+{
+"library": "attrs",
+"old": "25.3.0",
+"new": "25.4.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "attr.Attribute.from_counting_attr"
+},
+{
+"rule": "BC019",
+"symbol": "attr.Attribute.from_counting_attr"
+}
+]
+},
+{
+"library": "packaging",
+"old": "14.1",
+"new": "14.2",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "packaging.version.Specifier.__contains__"
+}
+]
+},
+{
+"library": "packaging",
+"old": "14.2",
+"new": "14.3",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "packaging.version.InvalidSpecifier"
+},
+{
+"rule": "BC002",
+"symbol": "packaging.version.Specifier"
+}
+]
+},
+{
+"library": "packaging",
+"old": "20.4",
+"new": "20.5",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "packaging.__author__"
+},
+{
+"rule": "BC004",
+"symbol": "packaging.__copyright__"
+},
+{
+"rule": "BC004",
+"symbol": "packaging.__email__"
+},
+{
+"rule": "BC004",
+"symbol": "packaging.__license__"
+},
+{
+"rule": "BC004",
+"symbol": "packaging.__summary__"
+},
+{
+"rule": "BC004",
+"symbol": "packaging.__title__"
+},
+{
+"rule": "BC004",
+"symbol": "packaging.__uri__"
+},
+{
+"rule": "BC004",
+"symbol": "packaging.__version__"
+}
+]
+},
+{
+"library": "packaging",
+"old": "24.1",
+"new": "24.2",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "packaging.tags.MacVersion"
+}
+]
+},
+{
+"library": "packaging",
+"old": "26.2",
+"new": "26.3",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC031",
+"symbol": "packaging.markers.UndefinedEnvironmentName"
+}
+]
+},
+{
+"library": "rich",
+"old": "0.2.2",
+"new": "0.2.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "rich.console.ConsoleOptions.copy"
+},
+{
+"rule": "BC003",
+"symbol": "rich.console.console_str"
+},
+{
+"rule": "BC001",
+"symbol": "rich.inspect"
+},
+{
+"rule": "BC010",
+"symbol": "rich.text.Text.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "rich.text.Text.word_wrap"
+}
+]
+},
+{
+"library": "rich",
+"old": "0.7.0",
+"new": "0.7.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "rich.Console.pop_style"
+},
+{
+"rule": "BC005",
+"symbol": "rich.Console.push_style"
+},
+{
+"rule": "BC005",
+"symbol": "rich.Console.style"
+},
+{
+"rule": "BC002",
+"symbol": "rich.console.StyleContext"
+}
+]
+},
+{
+"library": "rich",
+"old": "0.8.1",
+"new": "0.8.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC013",
+"symbol": "rich.progress.Progress.update"
+}
+]
+},
+{
+"library": "rich",
+"old": "0.8.3",
+"new": "0.8.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "rich.console.RenderGroup.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.console.RenderGroup.__init__"
+}
+]
+},
+{
+"library": "rich",
+"old": "0.8.5",
+"new": "0.8.6",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "rich.console.RichRenderable"
+}
+]
+},
+{
+"library": "rich",
+"old": "0.8.7",
+"new": "0.8.8",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "rich.text.Text.render"
+}
+]
+},
+{
+"library": "rich",
+"old": "0.8.8",
+"new": "0.8.9",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC005",
+"symbol": "rich.bar.Bar.update_progress"
+},
+{
+"rule": "BC010",
+"symbol": "rich.console.ConsoleThreadLocals.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "rich.console.ConsoleThreadLocals.style_stack"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.install"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.install"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.install"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.install"
+}
+]
+},
+{
+"library": "rich",
+"old": "0.8.11",
+"new": "0.8.12",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "rich.cjk"
+},
+{
+"rule": "BC004",
+"symbol": "rich.default_styles.PYTHON_STYLES"
+},
+{
+"rule": "BC005",
+"symbol": "rich.palette.Palette.hex"
+},
+{
+"rule": "BC001",
+"symbol": "rich.python"
+}
+]
+},
+{
+"library": "rich",
+"old": "0.8.12",
+"new": "0.8.13",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "rich.Console.pop_styles"
+},
+{
+"rule": "BC005",
+"symbol": "rich.Console.push_styles"
+},
+{
+"rule": "BC005",
+"symbol": "rich.Console.render_all"
+},
+{
+"rule": "BC005",
+"symbol": "rich.markdown.MarkdownContext.width"
+},
+{
+"rule": "BC005",
+"symbol": "rich.progress.Progress.tasks_ids"
+}
+]
+},
+{
+"library": "rich",
+"old": "1.0.3",
+"new": "1.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "rich.containers.Lines.justify"
+},
+{
+"rule": "BC019",
+"symbol": "rich.containers.Lines.justify"
+},
+{
+"rule": "BC010",
+"symbol": "rich.markdown.ImageItem.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "rich.markdown.ImageItem.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "rich.markdown.ImageItem.title"
+},
+{
+"rule": "BC011",
+"symbol": "rich.text.Text.wrap"
+},
+{
+"rule": "BC019",
+"symbol": "rich.text.Text.wrap"
+}
+]
+},
+{
+"library": "rich",
+"old": "1.1.1",
+"new": "1.1.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "rich.console.ConsoleThreadLocals.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "rich.console.ConsoleThreadLocals.control"
+},
+{
+"rule": "BC030",
+"symbol": "rich.control.Control"
+},
+{
+"rule": "BC018",
+"symbol": "rich.control.Control.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "rich.control.Control.codes"
+}
+]
+},
+{
+"library": "rich",
+"old": "1.1.5",
+"new": "1.1.6",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "rich.Console.render_str"
+}
+]
+},
+{
+"library": "rich",
+"old": "1.1.6",
+"new": "1.1.7",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "rich.text.Text.text"
+}
+]
+},
+{
+"library": "rich",
+"old": "1.1.9",
+"new": "1.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC014",
+"symbol": "rich.Console.render"
+}
+]
+},
+{
+"library": "rich",
+"old": "1.2.2",
+"new": "1.2.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "rich.bar.Bar.__init__"
+},
+{
+"rule": "BC010",
+"symbol": "rich.progress.Task.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "rich.progress.Task.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "rich.progress.Task.__init__"
+}
+]
+},
+{
+"library": "rich",
+"old": "1.2.3",
+"new": "1.3.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.Console.__init__"
+},
+{
+"rule": "BC010",
+"symbol": "rich.jupyter.JupyterRenderable.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "rich.jupyter.JupyterRenderable.text"
+},
+{
+"rule": "BC004",
+"symbol": "rich.jupyter.console"
+}
+]
+},
+{
+"library": "rich",
+"old": "1.3.0",
+"new": "1.3.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "rich.columns.Columns.__init__"
+}
+]
+},
+{
+"library": "rich",
+"old": "2.0.1",
+"new": "2.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "rich.progress.track"
+}
+]
+},
+{
+"library": "rich",
+"old": "4.2.1",
+"new": "4.2.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "rich.progress.iter_track"
+}
+]
+},
+{
+"library": "rich",
+"old": "5.1.2",
+"new": "5.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "rich.pretty.Pretty.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "rich.pretty.Pretty.no_wrap"
+},
+{
+"rule": "BC010",
+"symbol": "rich.pretty.install"
+},
+{
+"rule": "BC006",
+"symbol": "rich.rule.Rule.character"
+}
+]
+},
+{
+"library": "rich",
+"old": "6.1.2",
+"new": "6.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "rich.markdown.MarkdownContext.on_text"
+}
+]
+},
+{
+"library": "rich",
+"old": "7.0.0",
+"new": "7.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "rich.traceback.install"
+}
+]
+},
+{
+"library": "rich",
+"old": "9.2.0",
+"new": "9.3.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "rich.protocol.is_renderable"
+}
+]
+},
+{
+"library": "rich",
+"old": "9.3.0",
+"new": "9.4.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "rich.table.Table.get_row_style"
+},
+{
+"rule": "BC019",
+"symbol": "rich.table.Table.get_row_style"
+},
+{
+"rule": "BC019",
+"symbol": "rich.traceback.Stack.__init__"
+}
+]
+},
+{
+"library": "rich",
+"old": "9.5.1",
+"new": "9.6.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "rich.progress.Task.__init__"
+}
+]
+},
+{
+"library": "rich",
+"old": "9.8.2",
+"new": "9.9.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC013",
+"symbol": "rich.console.Console.status"
+},
+{
+"rule": "BC013",
+"symbol": "rich.console.Console.status"
+},
+{
+"rule": "BC013",
+"symbol": "rich.console.Console.status"
+},
+{
+"rule": "BC013",
+"symbol": "rich.console.Console.status"
+}
+]
+},
+{
+"library": "rich",
+"old": "9.10.0",
+"new": "9.11.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "rich.console.ConsoleOptions.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "rich.console.ConsoleOptions.__init__"
+},
+{
+"rule": "BC030",
+"symbol": "rich.progress.Progress"
+},
+{
+"rule": "BC006",
+"symbol": "rich.progress.Progress.auto_refresh"
+},
+{
+"rule": "BC006",
+"symbol": "rich.progress.Progress.ipy_widget"
+},
+{
+"rule": "BC005",
+"symbol": "rich.progress.Progress.process_renderables"
+},
+{
+"rule": "BC006",
+"symbol": "rich.progress.Progress.refresh_per_second"
+},
+{
+"rule": "BC006",
+"symbol": "rich.progress.Progress.transient"
+},
+{
+"rule": "BC013",
+"symbol": "rich.table.Table.grid"
+},
+{
+"rule": "BC013",
+"symbol": "rich.table.Table.grid"
+},
+{
+"rule": "BC013",
+"symbol": "rich.table.Table.grid"
+},
+{
+"rule": "BC013",
+"symbol": "rich.table.Table.grid"
+}
+]
+},
+{
+"library": "rich",
+"old": "9.11.0",
+"new": "9.11.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "rich.console.ScreenContext.update"
+},
+{
+"rule": "BC013",
+"symbol": "rich.console.ScreenContext.update"
+}
+]
+},
+{
+"library": "rich",
+"old": "9.12.0",
+"new": "9.12.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "rich.progress.Task.__init__"
+}
+]
+},
+{
+"library": "rich",
+"old": "10.0.0",
+"new": "10.0.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "rich.layout.Direction"
+}
+]
+},
+{
+"library": "rich",
+"old": "10.0.1",
+"new": "10.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "rich.jupyter.JupyterRenderable.__init__"
+},
+{
+"rule": "BC005",
+"symbol": "rich.jupyter.JupyterRenderable.render"
+},
+{
+"rule": "BC011",
+"symbol": "rich.jupyter.display"
+}
+]
+},
+{
+"library": "rich",
+"old": "10.1.0",
+"new": "10.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "rich.default_styles.MARKDOWN_STYLES"
+},
+{
+"rule": "BC006",
+"symbol": "rich.spinner.Spinner.time"
+},
+{
+"rule": "BC006",
+"symbol": "rich.status.Status.spinner"
+}
+]
+},
+{
+"library": "rich",
+"old": "10.2.1",
+"new": "10.2.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "rich.tui.manager"
+}
+]
+},
+{
+"library": "rich",
+"old": "10.2.2",
+"new": "10.3.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "rich.screen.Screen.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.screen.Screen.__init__"
+}
+]
+},
+{
+"library": "rich",
+"old": "10.3.0",
+"new": "10.4.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "rich.control.Control.move_to_row"
+},
+{
+"rule": "BC007",
+"symbol": "rich.segment.ControlType.CURSOR_MOVE_TO_ROW"
+}
+]
+},
+{
+"library": "rich",
+"old": "10.5.0",
+"new": "10.6.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "rich.console.ConsoleOptions.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "rich.console.ConsoleOptions.__init__"
+}
+]
+},
+{
+"library": "rich",
+"old": "11.0.0",
+"new": "11.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "rich.syntax.Syntax.from_path"
+}
+]
+},
+{
+"library": "rich",
+"old": "12.0.0",
+"new": "12.0.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC014",
+"symbol": "rich.segment.Segment.__init__"
+}
+]
+},
+{
+"library": "rich",
+"old": "12.0.1",
+"new": "12.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "rich.ansi.re_csi"
+}
+]
+},
+{
+"library": "rich",
+"old": "12.5.1",
+"new": "12.6.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "rich.layout.Layout.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "rich.layout.Layout.height"
+},
+{
+"rule": "BC019",
+"symbol": "rich.pretty.install"
+}
+]
+},
+{
+"library": "rich",
+"old": "13.0.1",
+"new": "13.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.extract"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.extract"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.extract"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.from_exception"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.from_exception"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.from_exception"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.from_exception"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.from_exception"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.from_exception"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.from_exception"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.from_exception"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.from_exception"
+},
+{
+"rule": "BC013",
+"symbol": "rich.traceback.Traceback.from_exception"
+}
+]
+},
+{
+"library": "rich",
+"old": "13.1.0",
+"new": "13.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "rich.markdown.CodeBlock.create"
+},
+{
+"rule": "BC018",
+"symbol": "rich.markdown.Heading.__init__"
+},
+{
+"rule": "BC018",
+"symbol": "rich.markdown.Heading.create"
+},
+{
+"rule": "BC006",
+"symbol": "rich.markdown.Heading.level"
+},
+{
+"rule": "BC018",
+"symbol": "rich.markdown.ImageItem.create"
+},
+{
+"rule": "BC018",
+"symbol": "rich.markdown.ListElement.create"
+},
+{
+"rule": "BC018",
+"symbol": "rich.markdown.MarkdownElement.create"
+},
+{
+"rule": "BC018",
+"symbol": "rich.markdown.Paragraph.create"
+}
+]
+},
+{
+"library": "rich",
+"old": "13.3.1",
+"new": "13.3.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "rich.pretty.JUPYTER_CLASSES_TO_NOT_RENDER"
+}
+]
+},
+{
+"library": "rich",
+"old": "13.6.0",
+"new": "13.7.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "rich.cells.chop_cells"
+},
+{
+"rule": "BC018",
+"symbol": "rich.cells.chop_cells"
+}
+]
+},
+{
+"library": "rich",
+"old": "13.7.1",
+"new": "13.8.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "rich.progress.Progress.track"
+},
+{
+"rule": "BC019",
+"symbol": "rich.progress.track"
+},
+{
+"rule": "BC019",
+"symbol": "rich.table.Column.__init__"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.6.7",
+"new": "0.6.8",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "httpx.ConnectionPool.acquire_connection"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.exceptions.NotConnected"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.7.1",
+"new": "0.7.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "httpx.AsyncResponse.__init__"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.AsyncioBackend.background_manager"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.BaseReader"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.BaseWriter"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.ConcurrencyBackend.background_manager"
+},
+{
+"rule": "BC019",
+"symbol": "httpx.HTTPConnection.__init__"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.Protocol"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.Response.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "httpx.SSLConfig.load_ssl_context_no_verify"
+},
+{
+"rule": "BC011",
+"symbol": "httpx.SSLConfig.load_ssl_context_verify"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.concurrency.AsyncioBackend"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.concurrency.BackgroundManager"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.concurrency.PoolSemaphore"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.concurrency.Reader"
+},
+{
+"rule": "BC004",
+"symbol": "httpx.concurrency.SSL_MONKEY_PATCH_APPLIED"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.concurrency.TimeoutFlag"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.concurrency.Writer"
+},
+{
+"rule": "BC003",
+"symbol": "httpx.concurrency.ssl_monkey_patch"
+},
+{
+"rule": "BC011",
+"symbol": "httpx.dispatch.asgi.BodyIterator.__init__"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.dispatch.asgi.BodyIterator.done"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.dispatch.http11.HTTP11Connection.__init__"
+},
+{
+"rule": "BC018",
+"symbol": "httpx.dispatch.http11.HTTP11Connection.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.dispatch.http11.HTTP11Connection.reader"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.dispatch.http11.HTTP11Connection.writer"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.__init__"
+},
+{
+"rule": "BC018",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.reader"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.writer"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.interfaces"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.models.BaseResponse.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.models.BaseResponse.protocol"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.7.2",
+"new": "0.7.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "httpx.AsyncioBackend.connect"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.BaseStream"
+},
+{
+"rule": "BC021",
+"symbol": "httpx.Client.send"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.ConcurrencyBackend.connect"
+},
+{
+"rule": "BC019",
+"symbol": "httpx.HTTPConnection.__init__"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.auth"
+},
+{
+"rule": "BC013",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "httpx.client.BaseClient.__init__"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.client.BaseClient.build_redirect_request"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.client.BaseClient.redirect_content"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.client.BaseClient.redirect_headers"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.client.BaseClient.redirect_method"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.client.BaseClient.redirect_url"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.client.BaseClient.send"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.client.BaseClient.send_handling_redirects"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.concurrency.asyncio.Stream"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.concurrency.base.BaseStream"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.models.BaseResponse.next"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.7.3",
+"new": "0.7.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "httpx.AsyncClient.delete"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.AsyncClient.get"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.AsyncClient.head"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.AsyncClient.options"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.AsyncClient.patch"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.AsyncClient.post"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.AsyncClient.put"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.AsyncClient.request"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.AsyncClient.send"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.Client.delete"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.Client.get"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.Client.head"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.Client.options"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.Client.patch"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.Client.post"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.Client.put"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.Client.request"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.Client.send"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.7.4",
+"new": "0.7.5",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "httpx.AsyncClient.delete"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.AsyncClient.delete"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.AsyncClient.delete"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.Client.delete"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.Client.delete"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.Client.delete"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.delete"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.delete"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.delete"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.7.5",
+"new": "0.7.6",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "httpx.AsyncioBackend.start_tls"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.ConcurrencyBackend.start_tls"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.concurrency.trio.TrioBackend.start_tls"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.delete"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.get"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.head"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.options"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.patch"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.post"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.put"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.request"
+},
+{
+"rule": "BC003",
+"symbol": "httpx.utils.get_environ_lower_and_upper"
+},
+{
+"rule": "BC003",
+"symbol": "httpx.utils.get_netrc_login"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.7.6",
+"new": "0.7.7",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "httpx.BaseTCPStream"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.concurrency.asyncio.TCPStream"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.concurrency.base.BaseTCPStream"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.concurrency.trio.TCPStream"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.9.1",
+"new": "0.9.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "httpx.dispatch.threaded"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.dispatch.wsgi"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.middleware.base"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.middleware.basic_auth"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.middleware.custom_auth"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.middleware.digest_auth"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.middleware.redirect"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.9.3",
+"new": "0.9.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "httpx.concurrency.asyncio.AsyncioBackend.fork"
+},
+{
+"rule": "BC018",
+"symbol": "httpx.concurrency.asyncio.AsyncioBackend.get_semaphore"
+},
+{
+"rule": "BC018",
+"symbol": "httpx.concurrency.asyncio.PoolSemaphore.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.concurrency.asyncio.PoolSemaphore.pool_limits"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.concurrency.asyncio.SocketStream.__init__"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.concurrency.asyncio.SocketStream.read"
+},
+{
+"rule": "BC014",
+"symbol": "httpx.concurrency.asyncio.SocketStream.read"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.concurrency.asyncio.SocketStream.timeout"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.concurrency.asyncio.SocketStream.write"
+},
+{
+"rule": "BC014",
+"symbol": "httpx.concurrency.asyncio.SocketStream.write"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.concurrency.auto.AutoBackend.fork"
+},
+{
+"rule": "BC018",
+"symbol": "httpx.concurrency.auto.AutoBackend.get_semaphore"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.concurrency.base.BaseEvent.clear"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.concurrency.base.BaseEvent.is_set"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.concurrency.base.BaseSocketStream.read"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.concurrency.base.ConcurrencyBackend.fork"
+},
+{
+"rule": "BC018",
+"symbol": "httpx.concurrency.base.ConcurrencyBackend.get_semaphore"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.concurrency.base.TimeoutFlag"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.concurrency.trio.Event.clear"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.concurrency.trio.Event.is_set"
+},
+{
+"rule": "BC018",
+"symbol": "httpx.concurrency.trio.PoolSemaphore.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.concurrency.trio.PoolSemaphore.pool_limits"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.concurrency.trio.SocketStream.__init__"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.concurrency.trio.SocketStream.read"
+},
+{
+"rule": "BC014",
+"symbol": "httpx.concurrency.trio.SocketStream.read"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.concurrency.trio.SocketStream.timeout"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.concurrency.trio.SocketStream.write"
+},
+{
+"rule": "BC014",
+"symbol": "httpx.concurrency.trio.SocketStream.write"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.concurrency.trio.TrioBackend.fork"
+},
+{
+"rule": "BC018",
+"symbol": "httpx.concurrency.trio.TrioBackend.get_semaphore"
+},
+{
+"rule": "BC004",
+"symbol": "httpx.config.DEFAULT_CA_BUNDLE_PATH"
+},
+{
+"rule": "BC004",
+"symbol": "httpx.config.DEFAULT_SSL_CONFIG"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.dispatch.connection.HTTPConnection.h11_connection"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.dispatch.connection.HTTPConnection.h2_connection"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.dispatch.http11.HTTP11Connection.timeout_flag"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.body_iter"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.h2_state"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.receive_event"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.receive_response"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.response_closed"
+},
+{
+"rule": "BC018",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.send_data"
+},
+{
+"rule": "BC011",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.send_headers"
+},
+{
+"rule": "BC018",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.send_headers"
+},
+{
+"rule": "BC019",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.send_headers"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.send_request_data"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.timeout_flags"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.dispatch.http2.HTTP2Connection.window_update_received"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.9.4",
+"new": "0.9.5",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "httpx.Client.authenticate"
+},
+{
+"rule": "BC011",
+"symbol": "httpx.Client.send_handling_redirects"
+},
+{
+"rule": "BC019",
+"symbol": "httpx.Client.send_handling_redirects"
+},
+{
+"rule": "BC030",
+"symbol": "httpx.DigestAuth"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.DigestAuth.__call__"
+},
+{
+"rule": "BC021",
+"symbol": "httpx.DigestAuth.__call__"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.Request.content_aiter"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.Request.encode_data"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.Request.is_streaming"
+},
+{
+"rule": "BC004",
+"symbol": "httpx.models.AuthTypes"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.10.0",
+"new": "0.10.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "httpx.Request.cookies"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.config.SSLConfig.with_overrides"
+},
+{
+"rule": "BC002",
+"symbol": "httpx.dispatch.base.OpenConnection"
+},
+{
+"rule": "BC006",
+"symbol": "httpx.dispatch.connection.HTTPConnection.open_connection"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.dispatch.connection.HTTPConnection.set_open_connection"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.12.0",
+"new": "0.12.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "httpx.api"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.auth"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.backends"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.backends.asyncio"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.backends.auto"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.backends.base"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.backends.trio"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.client"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.config"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.content_streams"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.decoders"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.dispatch"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.dispatch.asgi"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.dispatch.base"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.dispatch.connection"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.dispatch.connection_pool"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.dispatch.http11"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.dispatch.http2"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.dispatch.proxy_http"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.dispatch.urllib3"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.dispatch.wsgi"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.exceptions"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.models"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.status_codes"
+},
+{
+"rule": "BC001",
+"symbol": "httpx.utils"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.13.1",
+"new": "0.13.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "httpx.Client.init_proxy_transport"
+},
+{
+"rule": "BC019",
+"symbol": "httpx.Client.init_transport"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.14.0",
+"new": "0.14.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "httpx.HTTPError.request"
+},
+{
+"rule": "BC031",
+"symbol": "httpx.InvalidURL"
+},
+{
+"rule": "BC010",
+"symbol": "httpx.InvalidURL.__init__"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.18.1",
+"new": "0.18.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "httpx.AsyncHTTPTransport.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "httpx.HTTPTransport.__init__"
+}
+]
+},
+{
+"library": "httpx",
+"old": "0.23.0",
+"new": "0.23.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "httpx.AsyncByteStream.aread"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.SyncByteStream.read"
+},
+{
+"rule": "BC005",
+"symbol": "httpx.URL.raw"
+}
+]
+},
+{
+"library": "httpcore",
+"old": "0.0.2",
+"new": "0.0.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "httpcore.PoolManager"
+},
+{
+"rule": "BC005",
+"symbol": "httpcore.Response.__aenter__"
+},
+{
+"rule": "BC005",
+"symbol": "httpcore.Response.__aexit__"
+},
+{
+"rule": "BC001",
+"symbol": "httpcore.api"
+},
+{
+"rule": "BC003",
+"symbol": "httpcore.request"
+}
+]
+},
+{
+"library": "httpcore",
+"old": "0.2.0",
+"new": "0.2.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "httpcore.BadResponse"
+},
+{
+"rule": "BC002",
+"symbol": "httpcore.Connection"
+},
+{
+"rule": "BC005",
+"symbol": "httpcore.Origin.is_secure"
+},
+{
+"rule": "BC006",
+"symbol": "httpcore.Origin.scheme"
+},
+{
+"rule": "BC001",
+"symbol": "httpcore.compat"
+},
+{
+"rule": "BC001",
+"symbol": "httpcore.connections"
+},
+{
+"rule": "BC002",
+"symbol": "httpcore.exceptions.BadResponse"
+},
+{
+"rule": "BC001",
+"symbol": "httpcore.pool"
+},
+{
+"rule": "BC011",
+"symbol": "httpcore.sync.SyncResponse.__init__"
+}
+]
+},
+{
+"library": "httpcore",
+"old": "0.8.0",
+"new": "0.8.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "httpcore.AsyncByteStream.__init__"
+},
+{
+"rule": "BC018",
+"symbol": "httpcore.AsyncByteStream.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "httpcore.AsyncByteStream.close_func"
+},
+{
+"rule": "BC006",
+"symbol": "httpcore.AsyncByteStream.iterator"
+}
+]
+},
+{
+"library": "httpcore",
+"old": "0.10.0",
+"new": "0.10.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC012",
+"symbol": "httpcore.AsyncHTTPProxy.__init__"
+},
+{
+"rule": "BC012",
+"symbol": "httpcore.SyncHTTPProxy.__init__"
+}
+]
+},
+{
+"library": "httpcore",
+"old": "0.10.1",
+"new": "0.10.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "httpcore.AsyncConnectionPool.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "httpcore.SyncConnectionPool.__init__"
+}
+]
+},
+{
+"library": "httpcore",
+"old": "0.12.0",
+"new": "0.12.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "httpcore.AsyncConnectionPool.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "httpcore.SyncConnectionPool.__init__"
+}
+]
+},
+{
+"library": "httpcore",
+"old": "0.13.2",
+"new": "0.13.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "httpcore.AsyncConnectionPool.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "httpcore.SyncConnectionPool.__init__"
+}
+]
+},
+{
+"library": "httpcore",
+"old": "0.14.3",
+"new": "0.14.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "httpcore.AsyncHTTPProxy.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "httpcore.HTTPProxy.__init__"
+}
+]
+},
+{
+"library": "httpcore",
+"old": "0.14.4",
+"new": "0.14.5",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "httpcore.AsyncHTTPProxy.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "httpcore.HTTPProxy.__init__"
+}
+]
+},
+{
+"library": "httpcore",
+"old": "0.17.2",
+"new": "0.17.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "httpcore.backends"
+},
+{
+"rule": "BC001",
+"symbol": "httpcore.backends.asyncio"
+},
+{
+"rule": "BC001",
+"symbol": "httpcore.backends.auto"
+},
+{
+"rule": "BC001",
+"symbol": "httpcore.backends.base"
+},
+{
+"rule": "BC001",
+"symbol": "httpcore.backends.mock"
+},
+{
+"rule": "BC001",
+"symbol": "httpcore.backends.sync"
+},
+{
+"rule": "BC001",
+"symbol": "httpcore.backends.trio"
+}
+]
+},
+{
+"library": "httpcore",
+"old": "1.0.2",
+"new": "1.0.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "httpcore.AsyncConnectionPool.response_closed"
+},
+{
+"rule": "BC005",
+"symbol": "httpcore.ConnectionPool.response_closed"
+}
+]
+},
+{
+"library": "httpcore",
+"old": "1.0.6",
+"new": "1.0.7",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "httpcore.AsyncConnectionPool.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "httpcore.ConnectionPool.__init__"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "0.0.1",
+"new": "0.0.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "pydantic.fields.BaseField"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.fields.EnvField"
+},
+{
+"rule": "BC005",
+"symbol": "pydantic.main.BaseModel.dict"
+},
+{
+"rule": "BC001",
+"symbol": "pydantic.meta"
+},
+{
+"rule": "BC001",
+"symbol": "pydantic.settings"
+},
+{
+"rule": "BC001",
+"symbol": "pydantic.utils.dsn"
+},
+{
+"rule": "BC001",
+"symbol": "pydantic.utils.python"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "0.0.2",
+"new": "0.0.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "pydantic.exceptions.type_json"
+},
+{
+"rule": "BC006",
+"symbol": "pydantic.fields.Field.key_validator_tracks"
+},
+{
+"rule": "BC006",
+"symbol": "pydantic.fields.Field.track_count"
+},
+{
+"rule": "BC006",
+"symbol": "pydantic.fields.Field.validator_tracks"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.fields.ValidatorRoute"
+},
+{
+"rule": "BC003",
+"symbol": "pydantic.type_json"
+},
+{
+"rule": "BC003",
+"symbol": "pydantic.validators.find_validator"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "0.0.3",
+"new": "0.0.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "pydantic.ValidationError.errors"
+},
+{
+"rule": "BC006",
+"symbol": "pydantic.ValidationError.errors_jsonable"
+},
+{
+"rule": "BC003",
+"symbol": "pydantic.exceptions.jsonify_errors"
+},
+{
+"rule": "BC003",
+"symbol": "pydantic.jsonify_errors"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "0.0.5",
+"new": "0.0.6",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "pydantic.Module"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.types.Module"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "0.0.6",
+"new": "0.0.7",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC007",
+"symbol": "pydantic.fields.Shape.SEQUENCE"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "0.0.7",
+"new": "0.0.8",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC014",
+"symbol": "pydantic.fields.Field.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "pydantic.fields.Field.infer"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "0.9",
+"new": "0.9.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "pydantic.ConstrainedFloat.validate"
+},
+{
+"rule": "BC005",
+"symbol": "pydantic.ConstrainedInt.validate"
+},
+{
+"rule": "BC019",
+"symbol": "pydantic.validators.anystr_length_validator"
+},
+{
+"rule": "BC019",
+"symbol": "pydantic.validators.anystr_strip_whitespace"
+},
+{
+"rule": "BC019",
+"symbol": "pydantic.validators.number_size_validator"
+},
+{
+"rule": "BC011",
+"symbol": "pydantic.validators.uuid_validator"
+},
+{
+"rule": "BC011",
+"symbol": "pydantic.validators.uuid_validator"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "0.11.1",
+"new": "0.11.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "pydantic.SequenceError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.errors.SequenceError"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "1.2",
+"new": "1.3",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "pydantic.schema.field_class_to_schema_enum_disabled"
+},
+{
+"rule": "BC004",
+"symbol": "pydantic.schema.field_class_to_schema_enum_enabled"
+},
+{
+"rule": "BC004",
+"symbol": "pydantic.schema.validation_attribute_to_schema_keyword"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "1.3",
+"new": "1.4",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "pydantic.AnyStrMaxLengthError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.AnyStrMinLengthError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.ArbitraryTypeError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.BoolError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.BytesError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.CallableError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.ClassError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.ColorError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.ConfigError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.DataclassTypeError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.DateError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.DateTimeError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.DecimalError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.DecimalIsNotFiniteError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.DecimalMaxDigitsError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.DecimalMaxPlacesError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.DecimalWholeDigitsError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.DictError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.DurationError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.EmailError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.EnumError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.ExtraError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.FloatError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.FrozenSetError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.IPv4AddressError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.IPv4InterfaceError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.IPv4NetworkError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.IPv6AddressError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.IPv6InterfaceError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.IPv6NetworkError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.IPvAnyAddressError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.IPvAnyInterfaceError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.IPvAnyNetworkError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.IntegerError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.InvalidByteSize"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.InvalidByteSizeUnit"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.InvalidLengthForBrand"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.JsonError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.JsonTypeError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.ListError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.ListMaxLengthError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.ListMinLengthError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.LuhnValidationError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.MissingError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.NoneIsAllowedError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.NoneIsNotAllowedError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.NotDigitError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.NumberNotGeError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.NumberNotGtError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.NumberNotLeError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.NumberNotLtError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.NumberNotMultipleError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.PathError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.PathNotADirectoryError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.PathNotAFileError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.PathNotExistsError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.PatternError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.PyObjectError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.PydanticTypeError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.PydanticValueError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.SequenceError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.SetError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.StrError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.StrRegexError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.StrictBoolError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.SubclassError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.TimeError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.TupleError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.TupleLengthError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.UUIDError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.UUIDVersionError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.UrlError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.UrlExtraError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.UrlHostError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.UrlHostTldError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.UrlSchemeError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.UrlSchemePermittedError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.UrlUserInfoError"
+},
+{
+"rule": "BC002",
+"symbol": "pydantic.WrongConstantError"
+},
+{
+"rule": "BC004",
+"symbol": "pydantic.utils.ExcType"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "1.4",
+"new": "1.5",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "pydantic.ConstrainedList.list_length_validator"
+},
+{
+"rule": "BC004",
+"symbol": "pydantic.validators.pattern_validators"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "1.5.1",
+"new": "1.6",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "pydantic.color.parse_hsl"
+},
+{
+"rule": "BC018",
+"symbol": "pydantic.color.parse_hsl"
+},
+{
+"rule": "BC004",
+"symbol": "pydantic.typing.AnyType"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "1.6.2",
+"new": "1.7",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "pydantic.dataclasses.DataclassType"
+},
+{
+"rule": "BC004",
+"symbol": "pydantic.datetime_parse.MAX_NUMBER"
+},
+{
+"rule": "BC011",
+"symbol": "pydantic.schema.field_singleton_schema"
+},
+{
+"rule": "BC011",
+"symbol": "pydantic.schema.field_singleton_sub_fields_schema"
+},
+{
+"rule": "BC011",
+"symbol": "pydantic.schema.field_type_schema"
+},
+{
+"rule": "BC011",
+"symbol": "pydantic.schema.model_type_schema"
+},
+{
+"rule": "BC010",
+"symbol": "pydantic.utils.deep_update"
+},
+{
+"rule": "BC018",
+"symbol": "pydantic.validate_arguments"
+},
+{
+"rule": "BC010",
+"symbol": "pydantic.validators.enum_validator"
+},
+{
+"rule": "BC010",
+"symbol": "pydantic.validators.enum_validator"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "1.7",
+"new": "1.7.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC008",
+"symbol": "pydantic.PrivateAttr"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "1.7.1",
+"new": "1.7.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "pydantic.generics.get_caller_module_name"
+},
+{
+"rule": "BC003",
+"symbol": "pydantic.generics.is_call_from_module"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "1.7.4",
+"new": "1.8",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "pydantic.BaseModel.fields"
+},
+{
+"rule": "BC005",
+"symbol": "pydantic.BaseModel.to_string"
+},
+{
+"rule": "BC010",
+"symbol": "pydantic.ConstrainedList.list_length_validator"
+},
+{
+"rule": "BC010",
+"symbol": "pydantic.ConstrainedSet.set_length_validator"
+},
+{
+"rule": "BC005",
+"symbol": "pydantic.PyObject.__call__"
+},
+{
+"rule": "BC003",
+"symbol": "pydantic.Schema"
+},
+{
+"rule": "BC004",
+"symbol": "pydantic.datetime_parse.MAX_NUMBER"
+},
+{
+"rule": "BC005",
+"symbol": "pydantic.fields.ModelField.include_in_schema"
+},
+{
+"rule": "BC003",
+"symbol": "pydantic.fields.Schema"
+},
+{
+"rule": "BC003",
+"symbol": "pydantic.generics.resolve_type_hint"
+},
+{
+"rule": "BC019",
+"symbol": "pydantic.mypy.ModelConfigData.__init__"
+},
+{
+"rule": "BC003",
+"symbol": "pydantic.schema.multivalue_literal_field_for_schema"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "1.8.2",
+"new": "1.9.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "pydantic.BaseSettings.__init__"
+},
+{
+"rule": "BC018",
+"symbol": "pydantic.schema.add_field_type_to_schema"
+},
+{
+"rule": "BC004",
+"symbol": "pydantic.typing.GenericAlias"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "1.9.0",
+"new": "1.9.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "pydantic.schema.field_singleton_sub_fields_schema"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "1.9.2",
+"new": "1.10.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "pydantic.dataclasses.setattr_validate_assignment"
+},
+{
+"rule": "BC004",
+"symbol": "pydantic.main.compiled"
+},
+{
+"rule": "BC011",
+"symbol": "pydantic.validators.make_namedtuple_validator"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "1.10.1",
+"new": "1.10.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "pydantic.AnyUrl.quote"
+},
+{
+"rule": "BC006",
+"symbol": "pydantic.AnyUrl.quote_plus"
+},
+{
+"rule": "BC010",
+"symbol": "pydantic.stricturl"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "1.10.4",
+"new": "1.10.5",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "pydantic.utils.LimitedDict"
+}
+]
+},
+{
+"library": "pydantic",
+"old": "1.10.6",
+"new": "1.10.7",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "pydantic.mypy.PLUGIN_VERSION"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.1.4",
+"new": "0.1.5",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "starlette.Request.set_receive_channel"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.1.5",
+"new": "0.1.6",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "starlette.Response.set_content_length"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.Response.set_content_type"
+},
+{
+"rule": "BC004",
+"symbol": "starlette.response.StrDict"
+},
+{
+"rule": "BC004",
+"symbol": "starlette.response.StrPairs"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.1.6",
+"new": "0.1.7",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "starlette.Response.set_default_headers"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.StreamingResponse.set_default_headers"
+},
+{
+"rule": "BC018",
+"symbol": "starlette.datastructures.Headers.__init__"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.datastructures.Headers.get_list"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.datastructures.QueryParams.get_list"
+},
+{
+"rule": "BC001",
+"symbol": "starlette.middleware"
+},
+{
+"rule": "BC001",
+"symbol": "starlette.middleware.database"
+},
+{
+"rule": "BC001",
+"symbol": "starlette.multipart"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.1.7",
+"new": "0.1.8",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "starlette.Path"
+},
+{
+"rule": "BC002",
+"symbol": "starlette.PathPrefix"
+},
+{
+"rule": "BC002",
+"symbol": "starlette.Router"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.1.16",
+"new": "0.1.17",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "starlette.Request.relative_url"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.2.2",
+"new": "0.2.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "starlette.middleware"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.3.2",
+"new": "0.3.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC014",
+"symbol": "starlette.websockets.WebSocket.__init__"
+},
+{
+"rule": "BC014",
+"symbol": "starlette.websockets.WebSocket.__init__"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.3.3",
+"new": "0.3.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC030",
+"symbol": "starlette.datastructures.URL"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.datastructures.URL.replace_components"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.4.0",
+"new": "0.4.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "starlette.middleware.cors.CORSMiddleware.send"
+},
+{
+"rule": "BC018",
+"symbol": "starlette.middleware.cors.CORSMiddleware.simple_response"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.5.0",
+"new": "0.5.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "starlette.datastructures.QueryParams.__init__"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.5.1",
+"new": "0.5.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "starlette.status.WS_1000_OK"
+},
+{
+"rule": "BC004",
+"symbol": "starlette.status.WS_1001_LEAVING"
+},
+{
+"rule": "BC004",
+"symbol": "starlette.status.WS_1003_UNSUPPORTED_TYPE"
+},
+{
+"rule": "BC004",
+"symbol": "starlette.status.WS_1007_INALID_DATA"
+},
+{
+"rule": "BC004",
+"symbol": "starlette.status.WS_1009_TOO_BIG"
+},
+{
+"rule": "BC004",
+"symbol": "starlette.status.WS_1010_TLS_FAIL"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.5.2",
+"new": "0.5.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "starlette.graphql.GraphQLApp.handler"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.5.4",
+"new": "0.5.5",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "starlette.lifespan.LifespanContext.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "starlette.lifespan.LifespanContext.cleanup_event"
+},
+{
+"rule": "BC006",
+"symbol": "starlette.lifespan.LifespanContext.cleanup_timeout"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.lifespan.LifespanContext.wait_cleanup"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.6.2",
+"new": "0.6.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "starlette.middleware.wsgi.WSGIMiddleware.executor"
+},
+{
+"rule": "BC010",
+"symbol": "starlette.middleware.wsgi.WSGIResponder.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "starlette.middleware.wsgi.WSGIResponder.executor"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.7.0",
+"new": "0.7.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "starlette.responses.FileResponse.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "starlette.routing.Router.__init__"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.8.2",
+"new": "0.8.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "starlette.applications.Starlette.add_route"
+},
+{
+"rule": "BC019",
+"symbol": "starlette.applications.Starlette.route"
+},
+{
+"rule": "BC019",
+"symbol": "starlette.routing.Router.add_route"
+},
+{
+"rule": "BC019",
+"symbol": "starlette.routing.Router.route"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.8.4",
+"new": "0.8.5",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "starlette.routing.Route.param_names"
+},
+{
+"rule": "BC006",
+"symbol": "starlette.routing.WebSocketRoute.param_names"
+},
+{
+"rule": "BC011",
+"symbol": "starlette.routing.replace_params"
+},
+{
+"rule": "BC019",
+"symbol": "starlette.routing.replace_params"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.9.1",
+"new": "0.9.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "starlette.graphql.GraphQLApp.execute"
+},
+{
+"rule": "BC019",
+"symbol": "starlette.graphql.GraphQLApp.execute"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.9.8",
+"new": "0.9.9",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "starlette.graphql.GraphQLApp.execute"
+},
+{
+"rule": "BC019",
+"symbol": "starlette.graphql.GraphQLApp.execute"
+},
+{
+"rule": "BC006",
+"symbol": "starlette.middleware.lifespan.LifespanHandler.receive_buffer"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.middleware.lifespan.LifespanHandler.run_inner"
+},
+{
+"rule": "BC006",
+"symbol": "starlette.middleware.lifespan.LifespanHandler.send_buffer"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.9.10",
+"new": "0.9.11",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "starlette.datastructures.URL.params"
+},
+{
+"rule": "BC002",
+"symbol": "starlette.middleware.errors.DebugGenerator"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.routing.BaseRoute.compile_path"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.10.0",
+"new": "0.10.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "starlette.database.compile"
+},
+{
+"rule": "BC003",
+"symbol": "starlette.database.core.compile"
+},
+{
+"rule": "BC010",
+"symbol": "starlette.datastructures.DatabaseURL.__init__"
+},
+{
+"rule": "BC014",
+"symbol": "starlette.datastructures.DatabaseURL.__init__"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.10.3",
+"new": "0.10.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "starlette.applications.Starlette.load_template_env"
+},
+{
+"rule": "BC006",
+"symbol": "starlette.applications.Starlette.template_env"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.10.4",
+"new": "0.10.5",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "starlette.applications.Starlette.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "starlette.routing.Mount.__init__"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.10.5",
+"new": "0.10.6",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "starlette.applications.Starlette.lifespan_middleware"
+},
+{
+"rule": "BC002",
+"symbol": "starlette.routing.LifespanHandler"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.11.0",
+"new": "0.11.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "starlette.requests.HTTPConnection.database"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.11.2",
+"new": "0.11.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "starlette.responses.FileResponse.get_stat_headers"
+},
+{
+"rule": "BC004",
+"symbol": "starlette.staticfiles.NOT_MODIFIED_HEADERS"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.11.3",
+"new": "0.11.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "starlette.applications.Starlette.__init__"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.12.0",
+"new": "0.12.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "starlette.middleware.errors.ServerErrorMiddleware.generate_frame_html"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.12.2",
+"new": "0.12.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "starlette.middleware.errors.ServerErrorMiddleware.generate_frame_html"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.12.12",
+"new": "0.12.13",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "starlette.applications.Starlette.error_middleware"
+},
+{
+"rule": "BC006",
+"symbol": "starlette.applications.Starlette.exception_middleware"
+},
+{
+"rule": "BC019",
+"symbol": "starlette.exceptions.ExceptionMiddleware.__init__"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.13.1",
+"new": "0.13.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "starlette.middleware.errors.ServerErrorMiddleware.format_line"
+},
+{
+"rule": "BC018",
+"symbol": "starlette.middleware.errors.ServerErrorMiddleware.format_line"
+},
+{
+"rule": "BC010",
+"symbol": "starlette.middleware.errors.ServerErrorMiddleware.generate_frame_html"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.14.0",
+"new": "0.14.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "starlette.responses.UJSONResponse"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.41.2",
+"new": "0.41.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "starlette.middleware.Receive"
+},
+{
+"rule": "BC004",
+"symbol": "starlette.middleware.Scope"
+},
+{
+"rule": "BC004",
+"symbol": "starlette.middleware.Send"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.45.0",
+"new": "0.45.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "starlette.testclient.WebSocketTestSession.should_close"
+}
+]
+},
+{
+"library": "starlette",
+"old": "0.49.2",
+"new": "0.49.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "starlette.middleware.ASGIApp"
+}
+]
+},
+{
+"library": "starlette",
+"old": "1.3.1",
+"new": "1.4.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "starlette.middleware.gzip.GZipResponder.__init__"
+},
+{
+"rule": "BC020",
+"symbol": "starlette.middleware.gzip.GZipResponder.apply_compression"
+},
+{
+"rule": "BC006",
+"symbol": "starlette.middleware.gzip.GZipResponder.gzip_buffer"
+},
+{
+"rule": "BC006",
+"symbol": "starlette.middleware.gzip.GZipResponder.gzip_file"
+},
+{
+"rule": "BC020",
+"symbol": "starlette.middleware.gzip.IdentityResponder.apply_compression"
+}
+]
+},
+{
+"library": "starlette",
+"old": "1.6.0",
+"new": "1.7.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "starlette.testclient.TestClient.delete"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.testclient.TestClient.get"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.testclient.TestClient.head"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.testclient.TestClient.options"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.testclient.TestClient.patch"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.testclient.TestClient.post"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.testclient.TestClient.put"
+}
+]
+},
+{
+"library": "starlette",
+"old": "1.9.0",
+"new": "1.10.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "starlette.formparsers.FormParser.messages"
+},
+{
+"rule": "BC005",
+"symbol": "starlette.formparsers.FormParser.on_end"
+}
+]
+},
+{
+"library": "anyio",
+"old": "1.0.0",
+"new": "1.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "anyio.testing"
+}
+]
+},
+{
+"library": "anyio",
+"old": "1.2.1",
+"new": "1.2.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "anyio.abc.AsyncFile"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.CancelScope"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.CapacityLimiter"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.Condition"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.Event"
+},
+{
+"rule": "BC004",
+"symbol": "anyio.abc.IPAddressType"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.Lock"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.Queue"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.Semaphore"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.SocketStream"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.SocketStreamServer"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.Stream"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.TaskGroup"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.UDPSocket"
+}
+]
+},
+{
+"library": "anyio",
+"old": "1.2.2",
+"new": "1.2.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "anyio.abc.AsyncResource"
+},
+{
+"rule": "BC001",
+"symbol": "anyio.abc.files"
+},
+{
+"rule": "BC001",
+"symbol": "anyio.abc.networking"
+},
+{
+"rule": "BC001",
+"symbol": "anyio.abc.streams"
+},
+{
+"rule": "BC001",
+"symbol": "anyio.abc.synchronization"
+},
+{
+"rule": "BC001",
+"symbol": "anyio.abc.tasks"
+},
+{
+"rule": "BC001",
+"symbol": "anyio.wrappers"
+}
+]
+},
+{
+"library": "anyio",
+"old": "1.2.3",
+"new": "1.3.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "anyio.pytest_plugin.check_test_function_type"
+}
+]
+},
+{
+"library": "anyio",
+"old": "3.5.0",
+"new": "3.6.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "anyio.abc.TestRunner.call"
+}
+]
+},
+{
+"library": "anyio",
+"old": "4.0.0",
+"new": "4.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "anyio.abc.AsyncBackend.run_sync_in_worker_thread"
+}
+]
+},
+{
+"library": "anyio",
+"old": "4.4.0",
+"new": "4.5.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "anyio.key"
+},
+{
+"rule": "BC004",
+"symbol": "anyio.value"
+}
+]
+},
+{
+"library": "anyio",
+"old": "4.6.1",
+"new": "4.7.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "anyio.abc.AsyncBackend.wait_socket_readable"
+},
+{
+"rule": "BC005",
+"symbol": "anyio.abc.AsyncBackend.wait_socket_writable"
+},
+{
+"rule": "BC004",
+"symbol": "anyio.abc.key"
+},
+{
+"rule": "BC004",
+"symbol": "anyio.abc.value"
+}
+]
+},
+{
+"library": "anyio",
+"old": "4.9.0",
+"new": "4.10.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "anyio.Path.copy"
+},
+{
+"rule": "BC010",
+"symbol": "anyio.Path.copy_into"
+},
+{
+"rule": "BC010",
+"symbol": "anyio.to_interpreter.Worker.call"
+},
+{
+"rule": "BC021",
+"symbol": "anyio.to_interpreter.Worker.call"
+},
+{
+"rule": "BC005",
+"symbol": "anyio.to_interpreter.Worker.initialize"
+}
+]
+},
+{
+"library": "anyio",
+"old": "4.11.0",
+"new": "4.12.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "anyio.streams.memory.MemoryObjectItemReceiver"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.streams.memory.MemoryObjectStreamState"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.to_interpreter.Worker"
+}
+]
+},
+{
+"library": "anyio",
+"old": "4.12.0",
+"new": "4.12.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "anyio.abc.AsyncBackend.create_blocking_portal"
+}
+]
+},
+{
+"library": "anyio",
+"old": "4.12.1",
+"new": "4.13.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "anyio.functools.AsyncCacheInfo.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "anyio.functools.AsyncLRUCacheWrapper.__init__"
+}
+]
+},
+{
+"library": "anyio",
+"old": "4.14.2",
+"new": "4.15.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "anyio.abc.BlockingPortal"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.CancelScope"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.CapacityLimiter"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.Condition"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.Event"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.Lock"
+},
+{
+"rule": "BC002",
+"symbol": "anyio.abc.Semaphore"
+}
+]
+},
+{
+"library": "anyio",
+"old": "4.15.1",
+"new": "4.16.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "anyio.abc.AsyncBackend.connect_unix"
+}
+]
+},
+{
+"library": "typer",
+"old": "0.0.6",
+"new": "0.0.7",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "typer.BinaryFileRead"
+},
+{
+"rule": "BC002",
+"symbol": "typer.BinaryFileWrite"
+},
+{
+"rule": "BC002",
+"symbol": "typer.TextFile"
+},
+{
+"rule": "BC002",
+"symbol": "typer.models.BinaryFileRead"
+},
+{
+"rule": "BC002",
+"symbol": "typer.models.BinaryFileWrite"
+},
+{
+"rule": "BC002",
+"symbol": "typer.models.TextFile"
+}
+]
+},
+{
+"library": "typer",
+"old": "0.4.1",
+"new": "0.4.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "typer.main.generate_iter_convertor"
+}
+]
+},
+{
+"library": "typer",
+"old": "0.15.1",
+"new": "0.15.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "typer.rich_utils.print_with_rich"
+}
+]
+},
+{
+"library": "typer",
+"old": "0.20.0",
+"new": "0.20.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "typer.rich_utils.MarkupMode"
+}
+]
+},
+{
+"library": "typer",
+"old": "0.24.1",
+"new": "0.24.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC014",
+"symbol": "typer.core.TyperArgument.make_metavar"
+},
+{
+"rule": "BC014",
+"symbol": "typer.core.TyperOption.make_metavar"
+}
+]
+},
+{
+"library": "typer",
+"old": "0.26.2",
+"new": "0.26.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "typer.testing.CliRunner.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "typer.testing.CliRunner.catch_exceptions"
+}
+]
+},
+{
+"library": "typer",
+"old": "0.26.7",
+"new": "0.26.8",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "typer.rich_utils.MetavarHighlighter"
+},
+{
+"rule": "BC004",
+"symbol": "typer.rich_utils.STYLE_METAVAR"
+},
+{
+"rule": "BC004",
+"symbol": "typer.rich_utils.STYLE_METAVAR_SEPARATOR"
+},
+{
+"rule": "BC004",
+"symbol": "typer.rich_utils.metavar_highlighter"
+}
+]
+},
+{
+"library": "tenacity",
+"old": "3.3.0",
+"new": "3.4.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC008",
+"symbol": "tenacity.wait_jitter"
+}
+]
+},
+{
+"library": "tenacity",
+"old": "6.0.0",
+"new": "6.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC020",
+"symbol": "tenacity.AsyncRetrying.call"
+},
+{
+"rule": "BC018",
+"symbol": "tenacity.AsyncRetrying.wraps"
+}
+]
+},
+{
+"library": "tenacity",
+"old": "6.2.0",
+"new": "6.3.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "tenacity.AsyncRetrying.call"
+},
+{
+"rule": "BC018",
+"symbol": "tenacity.AsyncRetrying.wraps"
+},
+{
+"rule": "BC005",
+"symbol": "tenacity.TornadoRetrying.call"
+}
+]
+},
+{
+"library": "tenacity",
+"old": "8.1.0",
+"new": "8.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "tenacity.stop_base"
+},
+{
+"rule": "BC003",
+"symbol": "tenacity.wait.to_seconds"
+},
+{
+"rule": "BC004",
+"symbol": "tenacity.wait.wait_unit_type"
+},
+{
+"rule": "BC002",
+"symbol": "tenacity.wait_base"
+}
+]
+},
+{
+"library": "tenacity",
+"old": "8.2.3",
+"new": "8.3.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC020",
+"symbol": "tenacity.AsyncRetrying.iter"
+}
+]
+},
+{
+"library": "tenacity",
+"old": "9.1.4",
+"new": "9.2.1",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "tenacity.wait_exponential_jitter.initial"
+}
+]
+},
+{
+"library": "cachetools",
+"old": "0.8.0",
+"new": "0.8.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "cachetools.TTLCache.ExpiredError"
+}
+]
+},
+{
+"library": "cachetools",
+"old": "1.0.0",
+"new": "1.0.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "cachetools.cache.one"
+},
+{
+"rule": "BC003",
+"symbol": "cachetools.lfu.lfu_cache"
+},
+{
+"rule": "BC003",
+"symbol": "cachetools.lru.lru_cache"
+},
+{
+"rule": "BC003",
+"symbol": "cachetools.rr.rr_cache"
+},
+{
+"rule": "BC003",
+"symbol": "cachetools.ttl.ttl_cache"
+}
+]
+},
+{
+"library": "cachetools",
+"old": "1.0.1",
+"new": "1.0.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "cachetools.decorators"
+},
+{
+"rule": "BC001",
+"symbol": "cachetools.lock"
+},
+{
+"rule": "BC002",
+"symbol": "cachetools.lru.Link"
+},
+{
+"rule": "BC002",
+"symbol": "cachetools.ttl.Link"
+},
+{
+"rule": "BC002",
+"symbol": "cachetools.ttl.NestedTimer"
+}
+]
+},
+{
+"library": "cachetools",
+"old": "1.0.3",
+"new": "1.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "cachetools.cachedmethod"
+}
+]
+},
+{
+"library": "cachetools",
+"old": "1.1.0",
+"new": "1.1.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "cachetools.cache"
+},
+{
+"rule": "BC001",
+"symbol": "cachetools.decorators"
+},
+{
+"rule": "BC001",
+"symbol": "cachetools.method"
+}
+]
+},
+{
+"library": "cachetools",
+"old": "1.1.3",
+"new": "1.1.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "cachetools.base"
+}
+]
+},
+{
+"library": "cachetools",
+"old": "4.1.1",
+"new": "4.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC030",
+"symbol": "cachetools.Cache"
+}
+]
+},
+{
+"library": "cachetools",
+"old": "4.2.0",
+"new": "4.2.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "cachetools.abc"
+}
+]
+},
+{
+"library": "cachetools",
+"old": "4.2.2",
+"new": "4.2.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC001",
+"symbol": "cachetools.decorators"
+}
+]
+},
+{
+"library": "cachetools",
+"old": "7.2.7",
+"new": "7.2.8",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC015",
+"symbol": "cachetools.keys.methodkey"
+},
+{
+"rule": "BC015",
+"symbol": "cachetools.keys.typedmethodkey"
+}
+]
+},
+{
+"library": "tomlkit",
+"old": "0.5.3",
+"new": "0.5.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "tomlkit.items.Date.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "tomlkit.items.Date.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "tomlkit.items.Date.__init__"
+},
+{
+"rule": "BC018",
+"symbol": "tomlkit.items.Date.__new__"
+},
+{
+"rule": "BC011",
+"symbol": "tomlkit.items.DateTime.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "tomlkit.items.DateTime.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "tomlkit.items.DateTime.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "tomlkit.items.DateTime.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "tomlkit.items.DateTime.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "tomlkit.items.DateTime.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "tomlkit.items.DateTime.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "tomlkit.items.DateTime.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "tomlkit.items.Time.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "tomlkit.items.Time.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "tomlkit.items.Time.__init__"
+},
+{
+"rule": "BC011",
+"symbol": "tomlkit.items.Time.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "tomlkit.items.Time.__init__"
+},
+{
+"rule": "BC018",
+"symbol": "tomlkit.items.Time.__new__"
+}
+]
+},
+{
+"library": "tomlkit",
+"old": "0.11.0",
+"new": "0.11.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "tomlkit.container.ends_with_withespace"
+}
+]
+},
+{
+"library": "tomlkit",
+"old": "0.11.1",
+"new": "0.11.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC022",
+"symbol": "tomlkit.items.StringType.unit"
+}
+]
+},
+{
+"library": "tomlkit",
+"old": "0.11.3",
+"new": "0.11.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC022",
+"symbol": "tomlkit.items.StringType.unit"
+},
+{
+"rule": "BC003",
+"symbol": "tomlkit.items.lazy_property"
+}
+]
+},
+{
+"library": "tomlkit",
+"old": "0.15.0",
+"new": "0.15.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "tomlkit.items.Item.__delitem__"
+},
+{
+"rule": "BC005",
+"symbol": "tomlkit.items.Item.__getitem__"
+},
+{
+"rule": "BC005",
+"symbol": "tomlkit.items.Item.__setitem__"
+},
+{
+"rule": "BC001",
+"symbol": "tomlkit.toml_char"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "0.3.0",
+"new": "0.3.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "marshmallow.base.FieldABC.output"
+},
+{
+"rule": "BC018",
+"symbol": "marshmallow.base.FieldABC.output"
+},
+{
+"rule": "BC004",
+"symbol": "marshmallow.fields.dateformat_functions"
+},
+{
+"rule": "BC019",
+"symbol": "marshmallow.serializer.BaseSerializer.__init__"
+},
+{
+"rule": "BC018",
+"symbol": "marshmallow.serializer.BaseSerializer.is_valid"
+},
+{
+"rule": "BC018",
+"symbol": "marshmallow.serializer.BaseSerializer.marshal"
+},
+{
+"rule": "BC006",
+"symbol": "marshmallow.serializer.BaseSerializer.type_mapping"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "0.5.1",
+"new": "0.5.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "marshmallow.compat.LINUX"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "1.0.0",
+"new": "1.0.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "marshmallow.fields.Unmarshaller.__init__"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "1.1.0",
+"new": "1.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "marshmallow.validate.DOMAIN_REGEX"
+},
+{
+"rule": "BC004",
+"symbol": "marshmallow.validate.DOMAIN_WHITELIST"
+},
+{
+"rule": "BC004",
+"symbol": "marshmallow.validate.RELATIVE_URL_REGEX"
+},
+{
+"rule": "BC004",
+"symbol": "marshmallow.validate.URL_REGEX"
+},
+{
+"rule": "BC004",
+"symbol": "marshmallow.validate.USER_REGEX"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "2.0.0",
+"new": "2.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "marshmallow.MarshallingError"
+},
+{
+"rule": "BC002",
+"symbol": "marshmallow.UnmarshallingError"
+},
+{
+"rule": "BC002",
+"symbol": "marshmallow.exceptions.MarshallingError"
+},
+{
+"rule": "BC002",
+"symbol": "marshmallow.exceptions.UnmarshallingError"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "2.1.3",
+"new": "2.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "marshmallow.fields.QuerySelect"
+},
+{
+"rule": "BC002",
+"symbol": "marshmallow.fields.QuerySelectList"
+},
+{
+"rule": "BC019",
+"symbol": "marshmallow.marshalling.Unmarshaller.__call__"
+},
+{
+"rule": "BC019",
+"symbol": "marshmallow.marshalling.Unmarshaller.deserialize"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "2.2.1",
+"new": "2.3.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "marshmallow.fields.Field.__init__"
+},
+{
+"rule": "BC012",
+"symbol": "marshmallow.fields.Function.__init__"
+},
+{
+"rule": "BC012",
+"symbol": "marshmallow.fields.Method.__init__"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "2.6.1",
+"new": "2.7.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "marshmallow.base.SchemaABC.name"
+},
+{
+"rule": "BC006",
+"symbol": "marshmallow.base.SchemaABC.parent"
+},
+{
+"rule": "BC006",
+"symbol": "marshmallow.base.SchemaABC.root"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "2.13.2",
+"new": "2.13.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "marshmallow.SchemaOpts.__init__"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "2.13.6",
+"new": "2.14.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "marshmallow.validate.URL.RELATIVE_URL_REGEX"
+},
+{
+"rule": "BC006",
+"symbol": "marshmallow.validate.URL.URL_REGEX"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "2.15.1",
+"new": "2.15.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "marshmallow.marshalling.Marshaller.reset_errors"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "3.0.5",
+"new": "3.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC030",
+"symbol": "marshmallow.fields.Decimal"
+},
+{
+"rule": "BC030",
+"symbol": "marshmallow.fields.Int"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "3.1.1",
+"new": "3.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC030",
+"symbol": "marshmallow.Schema"
+},
+{
+"rule": "BC013",
+"symbol": "marshmallow.base.SchemaABC.dump"
+},
+{
+"rule": "BC013",
+"symbol": "marshmallow.base.SchemaABC.dumps"
+},
+{
+"rule": "BC013",
+"symbol": "marshmallow.base.SchemaABC.load"
+},
+{
+"rule": "BC013",
+"symbol": "marshmallow.base.SchemaABC.load"
+},
+{
+"rule": "BC013",
+"symbol": "marshmallow.base.SchemaABC.load"
+},
+{
+"rule": "BC013",
+"symbol": "marshmallow.base.SchemaABC.loads"
+},
+{
+"rule": "BC013",
+"symbol": "marshmallow.base.SchemaABC.loads"
+},
+{
+"rule": "BC013",
+"symbol": "marshmallow.base.SchemaABC.loads"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "3.21.3",
+"new": "3.22.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "marshmallow.types.Tag"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "3.23.3",
+"new": "3.24.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "marshmallow.base.FieldABC.name"
+},
+{
+"rule": "BC006",
+"symbol": "marshmallow.base.FieldABC.parent"
+},
+{
+"rule": "BC006",
+"symbol": "marshmallow.base.FieldABC.root"
+},
+{
+"rule": "BC002",
+"symbol": "marshmallow.base.SchemaABC"
+}
+]
+},
+{
+"library": "marshmallow",
+"old": "3.25.1",
+"new": "3.26.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC013",
+"symbol": "marshmallow.class_registry.get_class"
+}
+]
+},
+{
+"library": "structlog",
+"old": "20.1.0",
+"new": "20.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "structlog.stdlib.CRITICAL"
+},
+{
+"rule": "BC004",
+"symbol": "structlog.stdlib.DEBUG"
+},
+{
+"rule": "BC004",
+"symbol": "structlog.stdlib.ERROR"
+},
+{
+"rule": "BC004",
+"symbol": "structlog.stdlib.FATAL"
+},
+{
+"rule": "BC004",
+"symbol": "structlog.stdlib.INFO"
+},
+{
+"rule": "BC004",
+"symbol": "structlog.stdlib.NOTSET"
+},
+{
+"rule": "BC004",
+"symbol": "structlog.stdlib.WARN"
+},
+{
+"rule": "BC004",
+"symbol": "structlog.stdlib.WARNING"
+},
+{
+"rule": "BC018",
+"symbol": "structlog.stdlib.filter_by_level"
+},
+{
+"rule": "BC018",
+"symbol": "structlog.stdlib.render_to_log_kwargs"
+},
+{
+"rule": "BC018",
+"symbol": "structlog.stdlib.render_to_log_kwargs"
+}
+]
+},
+{
+"library": "structlog",
+"old": "21.2.0",
+"new": "21.3.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "structlog.stdlib.ProcessorFormatter.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "structlog.stdlib.ProcessorFormatter.processor"
+}
+]
+},
+{
+"library": "structlog",
+"old": "23.2.0",
+"new": "23.3.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "structlog.processors._NAME_TO_LEVEL"
+}
+]
+},
+{
+"library": "structlog",
+"old": "24.2.0",
+"new": "24.3.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC013",
+"symbol": "structlog.tracebacks.ExceptionDictTransformer.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "structlog.tracebacks.ExceptionDictTransformer.__init__"
+},
+{
+"rule": "BC013",
+"symbol": "structlog.tracebacks.ExceptionDictTransformer.__init__"
+},
+{
+"rule": "BC010",
+"symbol": "structlog.tracebacks.Frame.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "structlog.tracebacks.Frame.line"
+},
+{
+"rule": "BC019",
+"symbol": "structlog.tracebacks.to_repr"
+}
+]
+},
+{
+"library": "structlog",
+"old": "25.1.0",
+"new": "25.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "structlog.tracebacks.Stack.__init__"
+}
+]
+},
+{
+"library": "structlog",
+"old": "25.4.0",
+"new": "25.5.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC012",
+"symbol": "structlog.dev.ConsoleRenderer.__init__"
+},
+{
+"rule": "BC019",
+"symbol": "structlog.dev.RichTracebackFormatter.__init__"
+}
+]
+},
+{
+"library": "arrow",
+"old": "0.1.1",
+"new": "0.1.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "arrow.arrow"
+},
+{
+"rule": "BC014",
+"symbol": "arrow.arrow.Arrow.__init__"
+}
+]
+},
+{
+"library": "arrow",
+"old": "0.1.5",
+"new": "0.1.6",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC011",
+"symbol": "arrow.timezone.TimeZone.__init__"
+},
+{
+"rule": "BC014",
+"symbol": "arrow.timezone.TimeZone.__init__"
+}
+]
+},
+{
+"library": "arrow",
+"old": "0.3.2",
+"new": "0.3.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC023",
+"symbol": "arrow.formatter.DateTimeFormatter.format"
+},
+{
+"rule": "BC002",
+"symbol": "arrow.locales.BasicLocale"
+},
+{
+"rule": "BC005",
+"symbol": "arrow.locales.BasicLocale.format_humanize"
+},
+{
+"rule": "BC006",
+"symbol": "arrow.locales.ChineseCNLocale.intervals"
+},
+{
+"rule": "BC006",
+"symbol": "arrow.locales.ChineseTWLocale.intervals"
+},
+{
+"rule": "BC006",
+"symbol": "arrow.locales.EnglishLocale.intervals"
+},
+{
+"rule": "BC006",
+"symbol": "arrow.locales.GreekLocale.intervals"
+},
+{
+"rule": "BC006",
+"symbol": "arrow.locales.KoreanLocale.intervals"
+},
+{
+"rule": "BC005",
+"symbol": "arrow.locales.Locale.format_humanize"
+},
+{
+"rule": "BC002",
+"symbol": "arrow.locales.PluralChangingLocale"
+},
+{
+"rule": "BC005",
+"symbol": "arrow.locales.PluralChangingLocale.format_humanize"
+},
+{
+"rule": "BC006",
+"symbol": "arrow.locales.RussianLocale.intervals"
+},
+{
+"rule": "BC006",
+"symbol": "arrow.locales.UkrainianLocale.intervals"
+},
+{
+"rule": "BC004",
+"symbol": "arrow.locales.available_locales"
+},
+{
+"rule": "BC003",
+"symbol": "arrow.locales.get_locale_by_name"
+},
+{
+"rule": "BC023",
+"symbol": "arrow.parser.DateTimeParser.parse"
+}
+]
+},
+{
+"library": "arrow",
+"old": "0.4.2",
+"new": "0.4.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "arrow.locales.BrazilianLocale"
+}
+]
+},
+{
+"library": "arrow",
+"old": "0.15.5",
+"new": "0.15.6",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "arrow.locales.DeutschBaseLocale"
+}
+]
+},
+{
+"library": "arrow",
+"old": "1.1.1",
+"new": "1.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "arrow.Arrow.dehumanize"
+}
+]
+},
+{
+"library": "platformdirs",
+"old": "2.0.2",
+"new": "2.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "platformdirs.PY2"
+},
+{
+"rule": "BC004",
+"symbol": "platformdirs.os_name"
+},
+{
+"rule": "BC004",
+"symbol": "platformdirs.system"
+},
+{
+"rule": "BC004",
+"symbol": "platformdirs.unicode"
+}
+]
+},
+{
+"library": "filelock",
+"old": "3.0.6",
+"new": "3.0.8",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "filelock.BaseFileLock.lock"
+}
+]
+},
+{
+"library": "filelock",
+"old": "3.3.2",
+"new": "3.4.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "filelock.BaseFileLock.acquire"
+}
+]
+},
+{
+"library": "filelock",
+"old": "3.4.0",
+"new": "3.4.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC013",
+"symbol": "filelock.BaseFileLock.acquire"
+}
+]
+},
+{
+"library": "filelock",
+"old": "3.11.0",
+"new": "3.12.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC030",
+"symbol": "filelock.BaseFileLock"
+}
+]
+},
+{
+"library": "filelock",
+"old": "4.0.12",
+"new": "4.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC031",
+"symbol": "filelock.SoftFileLockLifetimeWarning"
+}
+]
+},
+{
+"library": "filelock",
+"old": "4.1.2",
+"new": "4.2.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC030",
+"symbol": "filelock.AsyncFileLock"
+}
+]
+},
+{
+"library": "idna",
+"old": "2.2",
+"new": "2.3",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC031",
+"symbol": "idna.IDNAError"
+}
+]
+},
+{
+"library": "idna",
+"old": "3.4",
+"new": "3.5",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "idna.codec.getregentry"
+}
+]
+},
+{
+"library": "idna",
+"old": "3.14",
+"new": "3.15",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "idna.valid_string_length"
+}
+]
+},
+{
+"library": "idna",
+"old": "3.16",
+"new": "3.17",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "idna.uts46data.uts46data"
+}
+]
+},
+{
+"library": "more-itertools",
+"old": "8.6.0",
+"new": "8.7.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "more_itertools.sort_together"
+}
+]
+},
+{
+"library": "more-itertools",
+"old": "8.12.0",
+"new": "8.13.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "more_itertools.grouper"
+}
+]
+},
+{
+"library": "more-itertools",
+"old": "10.7.0",
+"new": "10.8.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "more_itertools.reshape"
+}
+]
+},
+{
+"library": "more-itertools",
+"old": "11.0.1",
+"new": "11.0.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "more_itertools.more.Stats"
+},
+{
+"rule": "BC003",
+"symbol": "more_itertools.more.running_max"
+},
+{
+"rule": "BC003",
+"symbol": "more_itertools.more.running_min"
+},
+{
+"rule": "BC003",
+"symbol": "more_itertools.more.running_statistics"
+}
+]
+},
+{
+"library": "more-itertools",
+"old": "11.0.2",
+"new": "11.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "more_itertools.serialize.iterator"
+},
+{
+"rule": "BC006",
+"symbol": "more_itertools.serialize.lock"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "2.0.0",
+"new": "2.2.3",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "tqdm.tqdm.file"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "3.1.4",
+"new": "3.4.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "tqdm.tqdm.__init__"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "3.4.0",
+"new": "3.7.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC003",
+"symbol": "tqdm.format_interval"
+},
+{
+"rule": "BC003",
+"symbol": "tqdm.format_meter"
+},
+{
+"rule": "BC019",
+"symbol": "tqdm.tqdm.__init__"
+},
+{
+"rule": "BC006",
+"symbol": "tqdm.tqdm.avg_rate"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.7.2",
+"new": "4.7.4",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC008",
+"symbol": "tqdm.tqdm_notebook"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.10.0",
+"new": "4.11.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "tqdm.tqdm.__init__"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.13.0",
+"new": "4.14.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "tqdm.tqdm.__init__"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.19.1",
+"new": "4.19.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "tqdm.tqdm.clear"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.30.0",
+"new": "4.31.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "tqdm.tqdm.__init__"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.35.0",
+"new": "4.36.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "tqdm.tqdm_gui.display"
+},
+{
+"rule": "BC010",
+"symbol": "tqdm.tqdm_gui.display"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.37.0",
+"new": "4.38.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "tqdm.tqdm.__init__"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.43.0",
+"new": "4.44.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "tqdm.tqdm.__init__"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.46.1",
+"new": "4.47.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "tqdm.contrib.telegram.TelegramIO.flush"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.48.0",
+"new": "4.48.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC030",
+"symbol": "tqdm.asyncio.tqdm"
+},
+{
+"rule": "BC010",
+"symbol": "tqdm.asyncio.tqdm.display"
+},
+{
+"rule": "BC010",
+"symbol": "tqdm.asyncio.tqdm.display"
+},
+{
+"rule": "BC010",
+"symbol": "tqdm.asyncio.tqdm.status_printer"
+},
+{
+"rule": "BC010",
+"symbol": "tqdm.asyncio.tqdm.status_printer"
+},
+{
+"rule": "BC010",
+"symbol": "tqdm.asyncio.tqdm.status_printer"
+},
+{
+"rule": "BC006",
+"symbol": "tqdm.auto.tqdm.container"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.49.0",
+"new": "4.50.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "tqdm.tqdm.__init__"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.53.0",
+"new": "4.54.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "tqdm.tqdm.get_new"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.54.1",
+"new": "4.55.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "tqdm.tqdm.avg_time"
+},
+{
+"rule": "BC005",
+"symbol": "tqdm.tqdm.ema"
+},
+{
+"rule": "BC006",
+"symbol": "tqdm.tqdm_gui.avg_time"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.57.0",
+"new": "4.58.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "tqdm.tqdm.__init__"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.63.2",
+"new": "4.64.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "tqdm.contrib.bells.tqdm.tgio"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.66.0",
+"new": "4.66.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "tqdm.utils.envwrap"
+},
+{
+"rule": "BC018",
+"symbol": "tqdm.utils.envwrap"
+}
+]
+},
+{
+"library": "tqdm",
+"old": "4.66.6",
+"new": "4.67.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "tqdm.contrib.discord.DiscordIO.message"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "2.0.1",
+"new": "2.0.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "pyparsing.Dict.__init__"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.Optional.__init__"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "2.0.7",
+"new": "2.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "pyparsing.OneOrMore.__init__"
+},
+{
+"rule": "BC002",
+"symbol": "pyparsing.Upcase"
+},
+{
+"rule": "BC003",
+"symbol": "pyparsing.keepOriginalText"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "2.1.4",
+"new": "2.1.5",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "pyparsing.ParserElement.matches"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "2.1.5",
+"new": "2.1.6",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC019",
+"symbol": "pyparsing.ParserElement.runTests"
+},
+{
+"rule": "BC006",
+"symbol": "pyparsing.pyparsing_common.numeric"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "2.1.6",
+"new": "2.1.7",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "pyparsing.ParseSyntaxException.__init__"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "2.1.7",
+"new": "2.1.8",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC030",
+"symbol": "pyparsing.ZeroOrMore"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "2.1.8",
+"new": "2.1.9",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "pyparsing.pyparsing_common.sciReal"
+},
+{
+"rule": "BC006",
+"symbol": "pyparsing.pyparsing_common.signedInteger"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "2.2.1",
+"new": "2.2.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "pyparsing.SkipTo.asList"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "2.4.0",
+"new": "2.4.1.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC010",
+"symbol": "pyparsing.ParseResults.dump"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "2.4.2",
+"new": "2.4.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "pyparsing.Regex.compiledREtype"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "3.0.1",
+"new": "3.0.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC013",
+"symbol": "pyparsing.IndentedBlock.__init__"
+},
+{
+"rule": "BC002",
+"symbol": "pyparsing.helpers.IndentedBlock"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "3.0.7",
+"new": "3.0.8",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "pyparsing.ParserElement.re"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "3.0.9",
+"new": "3.1.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC013",
+"symbol": "pyparsing.ParserElement.try_parse"
+},
+{
+"rule": "BC006",
+"symbol": "pyparsing.SkipTo.ignoreExpr"
+},
+{
+"rule": "BC011",
+"symbol": "pyparsing.replace_html_entity"
+},
+{
+"rule": "BC011",
+"symbol": "pyparsing.replace_html_entity"
+},
+{
+"rule": "BC019",
+"symbol": "pyparsing.replace_html_entity"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "3.1.0",
+"new": "3.1.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC006",
+"symbol": "pyparsing.QuotedString.convertWhitespaceEscapes"
+},
+{
+"rule": "BC006",
+"symbol": "pyparsing.QuotedString.endQuoteChar"
+},
+{
+"rule": "BC006",
+"symbol": "pyparsing.QuotedString.endQuoteCharLen"
+},
+{
+"rule": "BC006",
+"symbol": "pyparsing.QuotedString.escChar"
+},
+{
+"rule": "BC006",
+"symbol": "pyparsing.QuotedString.escCharReplacePattern"
+},
+{
+"rule": "BC006",
+"symbol": "pyparsing.QuotedString.escQuote"
+},
+{
+"rule": "BC006",
+"symbol": "pyparsing.QuotedString.firstQuoteChar"
+},
+{
+"rule": "BC006",
+"symbol": "pyparsing.QuotedString.flags"
+},
+{
+"rule": "BC006",
+"symbol": "pyparsing.QuotedString.quoteChar"
+},
+{
+"rule": "BC006",
+"symbol": "pyparsing.QuotedString.quoteCharLen"
+},
+{
+"rule": "BC006",
+"symbol": "pyparsing.QuotedString.unquoteResults"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.SkipTo.ignore"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "3.1.1",
+"new": "3.1.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC002",
+"symbol": "pyparsing.exceptions.ExceptionWordUnicode"
+},
+{
+"rule": "BC011",
+"symbol": "pyparsing.util.replaced_by_pep8"
+},
+{
+"rule": "BC019",
+"symbol": "pyparsing.util.replaced_by_pep8"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "3.1.2",
+"new": "3.1.3",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC018",
+"symbol": "pyparsing.And.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.AtLineStart.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.AtStringStart.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.CaselessLiteral.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.CharsNotIn.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.CloseMatch.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.Each.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.Empty.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.FollowedBy.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.Forward.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.GoToColumn.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.IndentedBlock.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.Keyword.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.LineEnd.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.LineStart.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.Literal.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.Located.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.MatchFirst.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.NoMatch.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.NotAny.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.OneOrMore.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.Opt.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.Or.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.ParseElementEnhance.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.ParserElement.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.PrecededBy.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.QuotedString.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.Regex.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.Regex.parseImplAsGroupList"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.Regex.parseImplAsMatch"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.SkipTo.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.StringEnd.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.StringStart.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.White.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.Word.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.Word.parseImpl_regex"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.WordEnd.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.WordStart.parseImpl"
+},
+{
+"rule": "BC018",
+"symbol": "pyparsing.ZeroOrMore.parseImpl"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "3.2.0",
+"new": "3.2.1",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "pyparsing.core.ParseAction"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "3.2.5",
+"new": "3.3.0",
+"bump": "minor",
+"findings": [
+{
+"rule": "BC005",
+"symbol": "pyparsing.diagram.ConverterState.generate_unnamed"
+},
+{
+"rule": "BC006",
+"symbol": "pyparsing.diagram.ConverterState.unnamed_index"
+}
+]
+},
+{
+"library": "pyparsing",
+"old": "3.3.1",
+"new": "3.3.2",
+"bump": "patch",
+"findings": [
+{
+"rule": "BC004",
+"symbol": "pyparsing.common.PY_310"
+}
+]
+}
+]

@@ -1,0 +1,517 @@
+{
+ "summary": {
+  "entries": 40,
+  "detected": 36,
+  "warning_only": 1,
+  "missed": 3
+ },
+ "rows": [
+  {
+   "library": "urllib3",
+   "version": "2.6.0",
+   "needle": "HTTPResponse.getheaders",
+   "quote": "Removed the HTTPResponse.getheaders() method",
+   "result": "detected",
+   "previous": "2.5.0",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC005 urllib3.BaseHTTPResponse.getheaders"
+   ]
+  },
+  {
+   "library": "urllib3",
+   "version": "2.6.0",
+   "needle": "HTTPResponse.getheader",
+   "quote": "Removed the HTTPResponse.getheader(name, default) method",
+   "result": "detected",
+   "previous": "2.5.0",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC005 urllib3.BaseHTTPResponse.getheader",
+    "BC005 urllib3.BaseHTTPResponse.getheaders"
+   ]
+  },
+  {
+   "library": "urllib3",
+   "version": "2.0.2",
+   "needle": "urllib3.contrib.appengine",
+   "quote": "Removed urllib3.contrib.appengine.AppEngineManager",
+   "note": "Listed under 2.0.0 in the changelog; 2.0.0 and 2.0.1 are yanked on PyPI, so 2.0.2 is the first 2.x release in the survey.",
+   "result": "detected",
+   "previous": "1.26.20",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC001 urllib3.contrib.appengine"
+   ]
+  },
+  {
+   "library": "urllib3",
+   "version": "2.1.0",
+   "needle": "urllib3.contrib.securetransport",
+   "quote": "Removed support for the deprecated SecureTransport TLS implementation",
+   "result": "detected",
+   "previous": "2.0.7",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC001 urllib3.contrib.securetransport"
+   ]
+  },
+  {
+   "library": "flask",
+   "version": "2.3.0",
+   "needle": "flask.json.htmlsafe_dumps",
+   "quote": "json.htmlsafe_dumps and htmlsafe_dump functions are removed",
+   "result": "detected",
+   "previous": "2.2.5",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC003 flask.json.htmlsafe_dumps"
+   ]
+  },
+  {
+   "library": "flask",
+   "version": "2.3.0",
+   "needle": "flask.json.JSONEncoder",
+   "quote": "json.JSONEncoder and JSONDecoder classes, are removed",
+   "result": "detected",
+   "previous": "2.2.5",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC002 flask.json.JSONEncoder"
+   ]
+  },
+  {
+   "library": "flask",
+   "version": "2.1.0",
+   "needle": "safe_join",
+   "quote": "safe_join is removed, use werkzeug.utils.safe_join",
+   "result": "detected",
+   "previous": "2.0.3",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC003 flask.helpers.safe_join",
+    "BC003 flask.safe_join"
+   ]
+  },
+  {
+   "library": "flask",
+   "version": "2.1.0",
+   "needle": "total_seconds",
+   "quote": "total_seconds is removed, use timedelta.total_seconds",
+   "result": "detected",
+   "previous": "2.0.3",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC003 flask.helpers.total_seconds"
+   ]
+  },
+  {
+   "library": "werkzeug",
+   "version": "2.1.0",
+   "needle": "werkzeug.useragents",
+   "quote": "The user agent parser and the useragents module is removed",
+   "result": "detected",
+   "previous": "2.0.3",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC001 werkzeug.useragents"
+   ]
+  },
+  {
+   "library": "werkzeug",
+   "version": "2.1.0",
+   "needle": "get_ident",
+   "quote": "Remove locals.get_ident and related thread-local code",
+   "result": "detected",
+   "previous": "2.0.3",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC005 werkzeug.local.LocalManager.get_ident",
+    "BC003 werkzeug.local.get_ident"
+   ]
+  },
+  {
+   "library": "werkzeug",
+   "version": "2.1.0",
+   "needle": "disable_data_descriptor",
+   "quote": "Request.disable_data_descriptor is removed",
+   "result": "detected",
+   "previous": "2.0.3",
+   "symbol_in_old_api": false,
+   "found": [
+    "BC006 werkzeug.Request.disable_data_descriptor"
+   ]
+  },
+  {
+   "library": "werkzeug",
+   "version": "2.1.0",
+   "needle": "Response.freeze",
+   "detail": "no_etag",
+   "quote": "Remove the no_etag parameter from Response.freeze()",
+   "result": "detected",
+   "previous": "2.0.3",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC010 werkzeug.Response.freeze"
+   ]
+  },
+  {
+   "library": "werkzeug",
+   "version": "2.2.3",
+   "needle": "prepare_socket",
+   "quote": "Remove prepare_socket, which now happens when creating the server",
+   "result": "detected",
+   "previous": "2.2.2",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC003 werkzeug.serving.prepare_socket"
+   ]
+  },
+  {
+   "library": "click",
+   "version": "8.1.0",
+   "needle": "get_terminal_size",
+   "quote": "get_terminal_size is removed",
+   "result": "detected",
+   "previous": "8.0.4",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC003 click.get_terminal_size",
+    "BC003 click.termui.get_terminal_size"
+   ]
+  },
+  {
+   "library": "click",
+   "version": "8.1.0",
+   "needle": "get_os_args",
+   "quote": "get_os_args is removed, use sys.argv[1:] instead",
+   "result": "detected",
+   "previous": "8.0.4",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC003 click.get_os_args",
+    "BC003 click.utils.get_os_args"
+   ]
+  },
+  {
+   "library": "click",
+   "version": "8.1.0",
+   "needle": "resultcallback",
+   "quote": "Group.resultcallback is renamed to result_callback",
+   "result": "detected",
+   "previous": "8.0.4",
+   "symbol_in_old_api": false,
+   "found": [
+    "BC005 click.MultiCommand.resultcallback"
+   ]
+  },
+  {
+   "library": "attrs",
+   "version": "24.1.0",
+   "needle": "validators.provides",
+   "quote": "attrs.validators.provides() has been removed",
+   "result": "detected",
+   "previous": "23.2.0",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC003 attr.validators.provides"
+   ]
+  },
+  {
+   "library": "attrs",
+   "version": "22.1.0",
+   "needle": "Attribute.cmp",
+   "quote": "The deprecated cmp attribute of attrs.Attribute has been removed",
+   "result": "detected",
+   "previous": "21.4.0",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC005 attr.Attribute.cmp"
+   ]
+  },
+  {
+   "library": "attrs",
+   "version": "19.2.0",
+   "needle": "Attribute.convert",
+   "quote": "Removed deprecated Attribute attribute convert",
+   "result": "detected",
+   "previous": "19.1.0",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC005 attr.Attribute.convert"
+   ]
+  },
+  {
+   "library": "httpx",
+   "version": "0.28.0",
+   "needle": "Client.__init__",
+   "detail": "proxies",
+   "quote": "The deprecated proxies argument has now been removed",
+   "result": "detected",
+   "previous": "0.27.2",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC010 httpx.AsyncClient.__init__",
+    "BC010 httpx.Client.__init__"
+   ]
+  },
+  {
+   "library": "httpx",
+   "version": "0.28.0",
+   "needle": "Client.__init__",
+   "detail": "`app`",
+   "quote": "The deprecated app argument has now been removed",
+   "result": "detected",
+   "previous": "0.27.2",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC010 httpx.AsyncClient.__init__",
+    "BC010 httpx.Client.__init__"
+   ]
+  },
+  {
+   "library": "httpx",
+   "version": "0.15.0",
+   "needle": "Headers.getlist",
+   "quote": "The Headers.getlist() method ... is now fully removed",
+   "result": "detected",
+   "previous": "0.14.3",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC005 httpx.Headers.getlist"
+   ]
+  },
+  {
+   "library": "httpx",
+   "version": "0.15.0",
+   "needle": "QueryParams.getlist",
+   "quote": "The QueryParams.getlist() method ... is now fully removed",
+   "result": "detected",
+   "previous": "0.14.3",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC005 httpx.QueryParams.getlist"
+   ]
+  },
+  {
+   "library": "httpx",
+   "version": "0.15.0",
+   "needle": "URL.is_ssl",
+   "quote": "The URL.is_ssl property ... is now fully removed",
+   "result": "detected",
+   "previous": "0.14.3",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC005 httpx.URL.is_ssl"
+   ]
+  },
+  {
+   "library": "httpx",
+   "version": "0.15.0",
+   "needle": "httpx.PoolLimits",
+   "quote": "The httpx.PoolLimits class ... is now fully removed",
+   "result": "detected",
+   "previous": "0.14.3",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC002 httpx.PoolLimits"
+   ]
+  },
+  {
+   "library": "httpx",
+   "version": "0.23.1",
+   "needle": "RawURL",
+   "quote": "the API breaking change in 0.23.1, which removed RawURL",
+   "result": "missed",
+   "previous": "0.23.0",
+   "symbol_in_old_api": false,
+   "found": []
+  },
+  {
+   "library": "marshmallow",
+   "version": "4.0.0",
+   "needle": "marshmallow.utils.from_iso_date",
+   "quote": "from_iso_date, from_iso_time and from_iso_datetime are removed",
+   "result": "detected",
+   "previous": "3.26.2",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC003 marshmallow.utils.from_iso_date",
+    "BC003 marshmallow.utils.from_iso_datetime"
+   ]
+  },
+  {
+   "library": "marshmallow",
+   "version": "4.0.0",
+   "needle": "marshmallow.utils.get_fixed_timezone",
+   "quote": "Remove get_fixed_timezone from marshmallow.utils",
+   "result": "detected",
+   "previous": "3.26.2",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC003 marshmallow.utils.get_fixed_timezone"
+   ]
+  },
+  {
+   "library": "marshmallow",
+   "version": "4.0.0",
+   "needle": "marshmallow.base",
+   "quote": "The marshmallow.base module is removed",
+   "result": "detected",
+   "previous": "3.26.2",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC001 marshmallow.base"
+   ]
+  },
+  {
+   "library": "marshmallow",
+   "version": "4.0.0",
+   "needle": "Schema.loads",
+   "detail": "json_data",
+   "quote": "Rename json_data parameter of marshmallow.Schema.loads to s",
+   "result": "warning-only",
+   "previous": "3.26.2",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC111 marshmallow.Schema.loads"
+   ]
+  },
+  {
+   "library": "marshmallow",
+   "version": "4.0.0",
+   "needle": "marshmallow.decorators",
+   "detail": "pass_many",
+   "quote": "Rename pass_many parameter to pass_collection in pre/post processing methods",
+   "result": "detected",
+   "previous": "3.26.2",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC010 marshmallow.post_dump",
+    "BC010 marshmallow.post_load",
+    "BC010 marshmallow.pre_dump"
+   ]
+  },
+  {
+   "library": "cachetools",
+   "version": "6.0.0",
+   "needle": "MRUCache",
+   "quote": "Remove MRUCache and the @func.mru_cache decorator (breaking change)",
+   "result": "detected",
+   "previous": "5.5.2",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC002 cachetools.MRUCache"
+   ]
+  },
+  {
+   "library": "cachetools",
+   "version": "3.0.0",
+   "needle": "Cache.__init__",
+   "detail": "missing",
+   "quote": "Remove missing cache constructor parameter (breaking change)",
+   "result": "detected",
+   "previous": "2.1.0",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC010 cachetools.Cache.__init__",
+    "BC010 cachetools.LFUCache.__init__",
+    "BC010 cachetools.LRUCache.__init__"
+   ]
+  },
+  {
+   "library": "structlog",
+   "version": "25.5.0",
+   "needle": "ConsoleRenderer.__init__",
+   "detail": "pad_event",
+   "quote": "pad_event argument has been renamed to pad_event_to",
+   "excluded": "Picked from the changelog as a rename, but running it showed the old keyword still works (kept as a deprecated alias), so it is not a breaking change and is not counted.",
+   "result": "excluded",
+   "previous": null,
+   "found": []
+  },
+  {
+   "library": "packaging",
+   "version": "26.1",
+   "needle": "format_full_version",
+   "quote": "Rename format_full_version to _format_full_version",
+   "result": "missed",
+   "previous": "26.0",
+   "symbol_in_old_api": false,
+   "found": []
+  },
+  {
+   "library": "packaging",
+   "version": "23.0",
+   "needle": "__about__",
+   "quote": "Remove __about__ file, in favour of keeping constants in __init__",
+   "result": "missed",
+   "previous": "22.0",
+   "symbol_in_old_api": false,
+   "found": []
+  },
+  {
+   "library": "more-itertools",
+   "version": "11.0.0",
+   "needle": "zip_equal",
+   "quote": "zip_equal was removed",
+   "result": "detected",
+   "previous": "10.8.0",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC003 more_itertools.more.zip_equal",
+    "BC003 more_itertools.zip_equal"
+   ]
+  },
+  {
+   "library": "more-itertools",
+   "version": "9.0.0",
+   "needle": "collate",
+   "quote": "collate has been removed. Use the built-in heapq.merge instead",
+   "result": "detected",
+   "previous": "8.14.0",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC003 more_itertools.collate",
+    "BC003 more_itertools.more.collate"
+   ]
+  },
+  {
+   "library": "more-itertools",
+   "version": "6.0.0",
+   "needle": "substrings",
+   "quote": "An unused parameter was removed from substrings",
+   "result": "detected",
+   "previous": "5.0.0",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC010 more_itertools.substrings"
+   ]
+  },
+  {
+   "library": "h11",
+   "version": "0.6.0",
+   "needle": "Paused",
+   "quote": "Removed the Paused pseudo-event",
+   "result": "detected",
+   "previous": "0.5.0",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC002 h11.Paused"
+   ]
+  },
+  {
+   "library": "pydantic",
+   "version": "1.8",
+   "needle": "pydantic.Schema",
+   "quote": "remove Schema which was replaced by Field",
+   "result": "detected",
+   "previous": "1.7.4",
+   "symbol_in_old_api": true,
+   "found": [
+    "BC003 pydantic.Schema",
+    "BC003 pydantic.fields.Schema"
+   ]
+  }
+ ]
+}
