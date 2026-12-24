@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "breakcheck"
+version = "0.1.0"
+description = "Find backward-incompatible public API changes between two versions of a Python library and check the version bump against semantic versioning. Static analysis only."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Saket Kukatkar" }]
+keywords = ["semver", "api", "breaking-changes", "compatibility", "static-analysis", "sarif", "ci"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+breakcheck = "breakcheck.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/IamSaketKukatkar/breakcheck"
+
+[tool.setuptools]
+packages = ["breakcheck", "breakcheck.reports"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+extend-exclude = ["examples", "tests/fixtures"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["E501", "RUF001", "RUF003"]  # line length is handled by `ruff format`; tests use unicode on purpose
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
